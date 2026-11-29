@@ -86,7 +86,7 @@ def special_block(k,im):
     if k=="glass" or k=="tinted_glass" or k.endswith("_stained_glass"):return glass(im)[0]
     if "glass_pane_top" in k:return palette_scale(im)
     if k=="daylight_detector_inverted_top":return solar()
-    if k.startswith(("birch_door","oak_door","birch_trapdoor","crafting_table_")):return wood_joinery(im,k)
+    if k.startswith("crafting_table_"):return wood_joinery(im,k)
     if k in {"gold_block","iron_block","diamond_block","redstone_block"}:
         a=rgb(raster(im,"block","block/"+k+".png"));brush=np.sin((Y+X*.14)*2.7)*1.2
         return rgba(a+brush[:,:,None])

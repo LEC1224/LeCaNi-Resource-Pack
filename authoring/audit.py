@@ -71,6 +71,7 @@ def audit(source,van,out,routes):
             note=block_note(k);treatment="Material-specific native 64px face, retaining the override's identity and transparency."
         elif rel.startswith(TEX+"item/"):
             note=ITEMS[k];treatment="New illustration matched to the source sprite's occupied inventory bounds."
+            if k in ("oak_door","birch_door"):treatment="Inventory icon rendered from the same newly drawn 64 by 128 door used in the world."
         elif rel==TEX+"misc/pumpkinblur.png":
             note="Open central view with a soft dark perimeter.";treatment="Preserved the authored overlay and alpha falloff."
         else:raise ValueError("Unclassified server PNG: "+rel)

@@ -18,6 +18,7 @@ from masonry import STONE, SLATE
 from panes import PANES
 from materials import WOODS
 from timber import WEIGHTS
+from joinery import SPECIES
 from server import TEX,CTM,PAINTINGS
 from sprites import animation_grid
 
@@ -77,6 +78,16 @@ def validate(bundle,source,van):
         def im(p):return Image.open(io.BytesIO(z.read(p))).convert("RGBA")
         def tile(name):return np.array(im(TEX+"block/"+name+".png"))
         held=verify_held(z,van)
+        for wood in SPECIES:
+            top=tile(wood+"_door_top");bottom=tile(wood+"_door_bottom")
+            assert top.shape==bottom.shape==(64,64,4)
+            assert tile(wood+"_trapdoor").shape==(64,64,4)
+            if wood in ("oak","birch"):
+                whole=np.vstack([top,bottom])
+                end=83 if wood=="birch" else 42
+                assert whole[17:end,18:46,3].max()==0 and whole[108,32,3]==255
+                trim=whole[8:52,:12,:3].astype(int)
+                assert not ((trim[:,:,2]>trim[:,:,0]+25)&(trim[:,:,1]>trim[:,:,0]+25)).any()
         frames=0;paletted=0
         for r in cov:
             n=r["resource"];ref=van.image(n)
@@ -204,7 +215,7 @@ def validate(bundle,source,van):
                 assert choices[0]["model"]==base["model"]
                 assert all(all(v.get(k)==base.get(k) for k in ("x","y","uvlock")) for v in choices)
     print(json.dumps(dict(source_pngs=len(audit),layered_sources=len(layers),vanilla_textures=len(cov),ctm_states=checked_ctm,
-        animation_sheets=frames,held_tool_models=held,connected_pane_colors=len(PANES),plank_variants_per_species=len(WEIGHTS),palette_templates=paletted,custom_blockstates=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
+        animation_sheets=frames,held_tool_models=held,connected_pane_colors=len(PANES),door_and_trapdoor_sets=len(SPECIES),plank_variants_per_species=len(WEIGHTS),palette_templates=paletted,custom_blockstates=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
         full_stone_brick_texels=[64,32],deepslate_brick_texels=[64,32],cobblestone_courses=3,deepslate_tile_texels=[16,8],zip_bytes=bundle.stat().st_size,sha1=hashlib.sha1(bundle.read_bytes()).hexdigest()),indent=2))
 
 if __name__=="__main__":

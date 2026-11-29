@@ -18,6 +18,7 @@ from masonry import MASONRY, dressed
 from held_tools import write_tools
 from panes import write_panes
 from timber import write_timber
+from joinery import joinery_asset
 from materials import Materials,NATURAL_VARIANTS,variants,rgb,rgba,byte,lum,X,Y,close_edges,match_color,surface
 from server import TEX,ARMOR,HUD,BUTTONS,PAINTINGS,print_painting,colosseum,special_block,write_ctm,write_languages
 from sprites import render_asset,raster,palette_scale,animation_grid
@@ -94,6 +95,9 @@ def create_asset(path,ref,meta,source,van,mat):
         return None,"authentic title artwork or indexed panorama inherited"
     if path in van.templates or group=="trims" or rel.startswith(("entity/banner/","entity/shield/")):
         return palette_scale(ref),"palette-safe pattern reconstruction"
+    if group in ("block","item") and "door" in k:
+        result=joinery_asset(k,group,mat)
+        if result is not None:return result,"native two-block joinery and cutout artwork"
     if group=="block":
         fitting=workshop(k)
         if fitting is not None:return fitting,"illustrated workshop face"
