@@ -19,6 +19,8 @@ from held_tools import write_tools
 from panes import write_panes
 from timber import write_timber
 from joinery import joinery_asset
+from workshop_surfaces import workshop_surface
+from block_paint import paint_block
 from materials import Materials,NATURAL_VARIANTS,variants,rgb,rgba,byte,lum,X,Y,close_edges,match_color,surface
 from server import TEX,ARMOR,HUD,BUTTONS,PAINTINGS,print_painting,colosseum,special_block,write_ctm,write_languages
 from sprites import render_asset,raster,palette_scale,animation_grid
@@ -98,6 +100,10 @@ def create_asset(path,ref,meta,source,van,mat):
     if group in ("block","item") and "door" in k:
         result=joinery_asset(k,group,mat)
         if result is not None:return result,"native two-block joinery and cutout artwork"
+    if group=="block" or rel.startswith("entity/shulker/"):
+        study=Image.open(authored).convert("RGBA") if group=="block" and authored.is_file() else ref
+        result=workshop_surface(group,k,study)
+        if result is not None:return result,"native workshop or shell artwork on the original UV layout"
     if group=="block":
         fitting=workshop(k)
         if fitting is not None:return fitting,"illustrated workshop face"
@@ -138,6 +144,7 @@ def create_asset(path,ref,meta,source,van,mat):
         im=Image.open(old).convert("RGBA")
         return render_asset(im,group,path,meta),"server legacy asset on current UV layout"
     im=Image.open(authored).convert("RGBA") if authored.exists() else ref
+    if group=="block":return paint_block(im,path,meta),"source color regions painted with native material studies"
     return render_asset(im,group,path,meta),"server-guided surface reconstruction" if authored.exists() and group!="painting" else "material and contour reconstruction"
 
 def resource_path(rid,kind):
@@ -181,7 +188,7 @@ def variation_models(van,out,mat):
 
 def build(args):
     source=args.server.resolve();out=OUTPUT;van=Vanilla(args.jar,args.assets);mat=Materials(van,source)
-    write_json(out/"pack.mcmeta",{"pack":{"description":{"text":TITLE+"\nHearthland & Honey Limestone · 64× · Java 1.21.11"},"min_format":[75,0],"max_format":[75,0]}})
+    write_json(out/"pack.mcmeta",{"pack":{"description":{"text":TITLE+"\nHearthland & Honey Limestone · 64× · r2 · Java 1.21.11"},"min_format":[75,0],"max_format":[75,0]}})
     shutil.copyfile(source/"pack.png",out/"pack.png")
     coverage=[];groups=Counter()
     for path in sorted(k for k in van.names if k.startswith(TEX) and k.endswith(".png")):

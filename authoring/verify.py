@@ -63,6 +63,7 @@ def validate(bundle,source,van):
         assert hashlib.sha256((source/r["source"]).read_bytes()).hexdigest()==r["source_sha256"]
         assert r["interpretation"] and r["draft_treatment"] and r["vanilla_reference"] in van.names
     assert {r["resource"] for r in cov}=={n for n in van.names if n.startswith(TEX) and n.endswith(".png")}
+    repainted=sum(r["method"]=="source color regions painted with native material studies" for r in cov)
     with zipfile.ZipFile(bundle) as z:
         paths=set(z.namelist()); assert len(paths)==len(z.namelist()) and z.testzip() is None
         tree={p.relative_to(root).as_posix() for p in (root/"assets").rglob("*") if p.is_file()}|{"pack.png","pack.mcmeta"}
@@ -193,6 +194,17 @@ def validate(bundle,source,van):
         for i in (1,2):
             a=tile("lecani_glass/glint_"+str(i))
             assert 10<np.count_nonzero(a[:,:,3])<64 and a[:,:,3].max()>=128
+            for part in ("side","side_alt"):
+                model=json.loads(z.read("assets/minecraft/models/block/lecani_glass/glint_"+part+str(i)+".json"))
+                assert model["textures"]["glint"]=="minecraft:block/lecani_glass/glint_"+str(i)
+                assert all(face["texture"]=="#glint" for e in model["elements"] for face in e["faces"].values())
+        for name in ("piston_side","observer_top","chiseled_bookshelf_side","lectern_sides","stonecutter_side"):
+            a=tile(name)[:,:,:3].astype(float)
+            for axis in (0,1):
+                gradients=np.abs(np.diff(a,axis=axis)).mean(2)
+                if axis==1:gradients=gradients.T
+                # Four-texel seams expose the old 16px lattice on a 64px block.
+                assert gradients[3::4].mean()<1.45*gradients.mean(),name
         for wood in WOODS:
             name=wood+"_planks"
             variants=json.loads(z.read("assets/minecraft/blockstates/"+name+".json"))["variants"][""]
@@ -223,7 +235,7 @@ def validate(bundle,source,van):
                 assert choices[0]["model"]==base["model"]
                 assert all(all(v.get(k)==base.get(k) for k in ("x","y","uvlock")) for v in choices)
     print(json.dumps(dict(source_pngs=len(audit),layered_sources=len(layers),vanilla_textures=len(cov),ctm_states=checked_ctm,
-        animation_sheets=frames,held_tool_models=held,connected_pane_colors=len(PANES),door_and_trapdoor_sets=len(SPECIES),plank_variants_per_species=len(WEIGHTS),palette_templates=paletted,custom_blockstates=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
+        animation_sheets=frames,held_tool_models=held,connected_pane_colors=len(PANES),door_and_trapdoor_sets=len(SPECIES),plank_variants_per_species=len(WEIGHTS),secondary_block_faces_repainted=repainted,palette_templates=paletted,custom_blockstates=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
         full_stone_brick_texels=[64,32],deepslate_brick_texels=[64,32],cobblestone_courses=3,deepslate_tile_texels=[16,8],zip_bytes=bundle.stat().st_size,sha1=hashlib.sha1(bundle.read_bytes()).hexdigest()),indent=2))
 
 if __name__=="__main__":
