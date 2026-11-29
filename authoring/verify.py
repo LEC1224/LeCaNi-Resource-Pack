@@ -13,8 +13,38 @@ import numpy as np
 from PIL import Image
 
 from build import Vanilla
+from held_tools import HAND_VIEWS, TIERS, TOOLS, MODEL_DIR
 from server import TEX,CTM,PAINTINGS
 from sprites import animation_grid
+
+def verify_held(z, van):
+    count = 0
+    for tier in TIERS:
+        for tool in TOOLS:
+            name = tier + "_" + tool
+            item = "assets/minecraft/items/"+name+".json"
+            select = json.loads(z.read(item))["model"]
+            assert select["fallback"] == van.obj(item)["model"]
+            case = select["cases"][0]
+            assert set(case["when"]) == set(HAND_VIEWS)
+            assert case["model"]["model"] == "minecraft:item/lecani_held/"+name
+            geo = json.loads(z.read(MODEL_DIR+"/"+name+".json"))
+            assert geo["display"] == van.obj("assets/minecraft/models/item/handheld.json")["display"]
+            image = Image.open(io.BytesIO(z.read(TEX+"item/"+name+".png"))).convert("RGBA")
+            mask = np.asarray(image)[:, :, 3] >= 128
+            depth = np.zeros(mask.shape)
+            for part in geo["elements"]:
+                x, low, front = part["from"]; right, high, back = part["to"]
+                u, v, u1, v1 = part["faces"]["south"]["uv"]
+                assert [u,v,u1,v1] == [x,16-high,right,16-low] and abs(front+back-16)<.001
+                assert part["faces"]["north"]["uv"] == [u1,v,u,v1]
+                area = depth[round(4*v):round(4*v1),round(4*u):round(4*u1)]
+                assert not area.any()
+                area[:] = back-front
+            assert np.array_equal(mask,depth>0) and len(np.unique(depth[mask]))>=4,name
+            assert depth[mask].min()<.20 and .64<=depth.max()<1,name
+            count += 1
+    return count
 
 def validate(bundle,source,van):
     root=Path(__file__).resolve().parent.parent
@@ -42,6 +72,7 @@ def validate(bundle,source,van):
         assert settings["min_format"]==settings["max_format"]==[75,0]
         def im(p):return Image.open(io.BytesIO(z.read(p))).convert("RGBA")
         def tile(name):return np.array(im(TEX+"block/"+name+".png"))
+        held=verify_held(z,van)
         frames=0;paletted=0
         for r in cov:
             n=r["resource"];ref=van.image(n)
@@ -132,7 +163,7 @@ def validate(bundle,source,van):
                     for k,v in model.get("textures",{}).items():
                         if not v.startswith("#"):assert TEX+v.split(":")[-1]+".png" in paths|van.names
     print(json.dumps(dict(source_pngs=len(audit),layered_sources=len(layers),vanilla_textures=len(cov),ctm_states=checked_ctm,
-        animation_sheets=frames,palette_templates=paletted,weighted_blocks=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
+        animation_sheets=frames,held_tool_models=held,palette_templates=paletted,weighted_blocks=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
         full_stone_brick_texels=[64,32],deepslate_tile_texels=[16,8],zip_bytes=bundle.stat().st_size,sha1=hashlib.sha1(bundle.read_bytes()).hexdigest()),indent=2))
 
 if __name__=="__main__":

@@ -14,6 +14,7 @@ from PIL import Image
 
 from audit import audit,layered_sources
 from details import ashlar,workshop,standard_tool
+from held_tools import write_tools
 from materials import Materials,NATURAL_VARIANTS,variants,rgb,rgba,byte,lum,X,Y,close_edges,match_color,surface
 from server import TEX,ARMOR,HUD,BUTTONS,PAINTINGS,print_painting,colosseum,special_block,write_ctm,write_languages
 from sprites import render_asset,raster,palette_scale,animation_grid
@@ -192,6 +193,7 @@ def build(args):
                 write_json(out/(path+".mcmeta"),meta)
         coverage.append((path,"{}x{}".format(*ref.size),"{}x{}".format(*im.size) if im is not None else "inherited",method))
     count,models=variation_models(van,out,mat)
+    write_tools(out,van,write_json)
     ctm=write_ctm(source,out);write_languages(out)
     rows=audit(source,van,out,ctm)
     layered_sources(source,van,out)
