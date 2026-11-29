@@ -1,7 +1,8 @@
 {
   "ambientocclusion": false,
   "textures": {
-    "particle": "minecraft:block/lecani_glass/glint_1"
+    "particle": "#glint",
+    "glint": "minecraft:block/lecani_glass/glint_1"
   },
   "elements": [
     {
@@ -23,7 +24,7 @@
             0,
             16
           ],
-          "texture": "minecraft:block/lecani_glass/glint_1"
+          "texture": "#glint"
         },
         "east": {
           "uv": [
@@ -32,7 +33,7 @@
             7,
             16
           ],
-          "texture": "minecraft:block/lecani_glass/glint_1"
+          "texture": "#glint"
         }
       }
     }

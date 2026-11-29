@@ -44,11 +44,11 @@ def write_panes(out, van, source, write_json, save):
             continue
         for index in (1, 2):
             sheen = deepcopy(template)
-            sheen["textures"] = {"particle": PREFIX+"glint_"+str(index)}
+            sheen["textures"] = {"particle": "#glint", "glint": PREFIX+"glint_"+str(index)}
             for el in sheen["elements"]:
                 el["from"][0] -= .018
                 el["to"][0] += .018
-                el["faces"] = {direction: dict(face, texture=PREFIX+"glint_"+str(index))
+                el["faces"] = {direction: dict(face, texture="#glint")
                                for direction, face in el["faces"].items() if face["texture"] == "#pane"}
             write_json(directory/("glint_"+part+str(index)+".json"), sheen)
     for block in PANES:
