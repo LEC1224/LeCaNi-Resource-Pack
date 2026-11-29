@@ -224,7 +224,15 @@ class Materials:
             else:out=neutral(a,148,1.45)
             return rgba(out,alpha)
         for kind,base in (("_wool","wool"),("_concrete_powder","concrete_powder"),("_concrete","concrete"),("_terracotta","terracotta")):
-            if k.endswith(kind) and k[:-len(kind)] in DYES:return rgba(dye(surface(base),self.tone(k),.83))
+            if k.endswith(kind) and k[:-len(kind)] in DYES:
+                if kind=="_concrete":
+                    # A poured wall has pinholes and fine aggregate at this distance.
+                    # Remove the directional rock ridges that tiled across large backdrops.
+                    pigment=self.tone(k)
+                    a=lum(surface(base));aggregate=(a-blur(a,1.25))*.055
+                    pores=grain("poured:"+k);aggregate+=pores*.66+np.where(pores<-2.05,-3.0,0)
+                    return rgba(close_edges(pigment+aggregate[:,:,None]))
+                return rgba(dye(surface(base),self.tone(k),.83))
         if k=="terracotta":return rgba(match_color(surface("terracotta"),self.tone(k),.75))
         if k in ("ice","frosted_ice_0"):
             ref=np.array(self.reference(k));a=match_color(surface("ice"),ref[:,:,:3].mean((0,1)),.55)
