@@ -30,7 +30,50 @@ def board_tone(mat, wood):
     }.get(wood,mat.tone(wood+"_planks"))*np.ones(3)*.20
 
 
+@lru_cache(None)
+def hearthland_oak(index, with_twigs=True):
+    original=rgb(Image.open(HERE/"masters/joinery/hearthland-oak.png"))
+    open_grain=rgb(Image.open(HERE/"masters/joinery/open-oak.png"))
+    rng=np.random.RandomState(seed("hearthland-open-grain-"+str(index)))
+    result=original.copy()
+    for row in range(4):
+        # Two open-grained courses from the approved artwork survive at native resolution.
+        # The other donors are newly painted continuations of that same cut of oak.
+        donor=(row+index)%4
+        target=original[row*16:row*16+14]
+        if donor<2:
+            band=original[32*donor:32*donor+14].copy()
+        else:
+            j=(row+index*3)%4
+            strip=open_grain[16*j:16*j+16]
+            band=rgb(Image.fromarray(byte(strip)).resize((72,14),Image.Resampling.LANCZOS))
+        if (index+row)%3==1:band=band[:,::-1]
+        x0=rng.randint(0,band.shape[1])
+        band=band[:,(np.arange(64)+x0)%band.shape[1]]
+        average=target.mean((0,1))
+        contrast=np.clip(target.std((0,1))/np.maximum(1,band.std((0,1))),.6,1.7)
+        result[row*16:row*16+14]=(band-band.mean((0,1)))*contrast+average
+        # Keep the original dark seam and lit lip. Occasional end grain breaks a board.
+        for y in (row*16+14,row*16+15):
+            result[y]=np.roll(original[y],x0,axis=0)
+        if (index+row)%3==1:
+            seam=rng.randint(10,54)
+            result[row*16+1:row*16+14,seam]*=.73
+            result[row*16+1:row*16+14,seam+1]+=5
+    boundary=np.minimum(X,63-X)
+    alpha=np.clip(boundary/3,0,1)[:,:,None]
+    shared=.65*original.mean(1)+.35*(original[:,3]+original[:,-4])/2
+    result=shared[:,None,:]*(1-alpha)+result*alpha
+    if with_twigs and index in (6,7):
+        cx,cy=(19,23) if index==6 else (47,55)
+        kernel=np.array([[0,.2,.5,.2,0],[.25,.70,1.,.75,.15],[0,.18,.4,.20,0]])
+        result[cy-1:cy+2,cx-2:cx+3]-=kernel[:,:,None]*np.array([46,36,24])
+    return rgba(result)
+
+
 def boards(wood, index, mat):
+    if wood=="oak":
+        return hearthland_oak(index)
     mosaic = wood == "bamboo_mosaic"
     species = "bamboo" if mosaic else wood
     tone = board_tone(mat,species)
@@ -86,8 +129,6 @@ def boards(wood, index, mat):
         border=np.minimum(X,63-X)
         factor=np.clip(border/4,0,1)[:,:,None]
         base=shared[:,None,:]*(1-factor)+base*factor
-    if species=="oak":
-        base += np.array([8,1,-3])
     return rgba(base)
 
 

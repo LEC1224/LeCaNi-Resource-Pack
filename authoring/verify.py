@@ -17,7 +17,7 @@ from held_tools import HAND_VIEWS, TIERS, TOOLS, MODEL_DIR
 from masonry import STONE, SLATE
 from panes import PANES
 from materials import WOODS
-from timber import WEIGHTS
+from timber import WEIGHTS, hearthland_oak
 from joinery import SPECIES
 from server import TEX,CTM,PAINTINGS
 from sprites import animation_grid
@@ -201,6 +201,14 @@ def validate(bundle,source,van):
             assert len({b.tobytes() for b in boards})==len(boards)
             for b in boards:
                 assert np.array_equal(b[:,0],boards[0][:,-1])
+            if wood=="oak":
+                reference=np.asarray(Image.open(root/"authoring/masters/joinery/hearthland-oak.png")).mean((0,1))
+                for i,b in enumerate(boards):
+                    quiet=np.asarray(hearthland_oak(i,False))
+                    change=np.any(b!=quiet,axis=2)
+                    assert change.sum()==(11 if i in (6,7) else 0)
+                    assert np.max(abs(b[:,:,:3].mean((0,1))-reference))<1
+                assert sum(WEIGHTS[6:])/sum(WEIGHTS)==1/14
         for name in ("oak_stairs","oak_slab","oak_fence","oak_fence_gate","oak_log","deepslate_brick_wall"):
             p="assets/minecraft/blockstates/"+name+".json"
             old=van.obj(p);new=json.loads(z.read(p))
