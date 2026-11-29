@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/lecani_glass/sheet_noside_alt",
+  "textures": {
+    "pane": "minecraft:block/lecani_glass/light_gray_stained_glass_body",
+    "edge": "minecraft:block/light_gray_stained_glass_pane_top"
+  }
+}

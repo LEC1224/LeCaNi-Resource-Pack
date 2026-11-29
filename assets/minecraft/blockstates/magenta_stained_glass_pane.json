@@ -1,0 +1,159 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/magenta_stained_glass_pane_post"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/magenta_stained_glass_pane_side"
+      },
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/magenta_stained_glass_pane_side",
+        "y": 90
+      },
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/magenta_stained_glass_pane_side_alt"
+      },
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/magenta_stained_glass_pane_side_alt",
+        "y": 90
+      },
+      "when": {
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/magenta_stained_glass_pane_noside"
+      },
+      "when": {
+        "north": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/magenta_stained_glass_pane_noside_alt"
+      },
+      "when": {
+        "east": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/magenta_stained_glass_pane_noside_alt",
+        "y": 90
+      },
+      "when": {
+        "south": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/magenta_stained_glass_pane_noside",
+        "y": 270
+      },
+      "when": {
+        "west": "false"
+      }
+    },
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/lecani_glass/empty",
+          "weight": 9
+        },
+        {
+          "model": "minecraft:block/lecani_glass/glint_side1",
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/lecani_glass/glint_side2",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/lecani_glass/empty",
+          "y": 90,
+          "weight": 9
+        },
+        {
+          "model": "minecraft:block/lecani_glass/glint_side1",
+          "y": 90,
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/lecani_glass/glint_side2",
+          "y": 90,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/lecani_glass/empty",
+          "weight": 9
+        },
+        {
+          "model": "minecraft:block/lecani_glass/glint_side_alt1",
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/lecani_glass/glint_side_alt2",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "minecraft:block/lecani_glass/empty",
+          "y": 90,
+          "weight": 9
+        },
+        {
+          "model": "minecraft:block/lecani_glass/glint_side_alt1",
+          "y": 90,
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/lecani_glass/glint_side_alt2",
+          "y": 90,
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

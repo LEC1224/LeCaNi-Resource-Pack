@@ -1,0 +1,40 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "minecraft:block/lecani_glass/glint_1"
+  },
+  "elements": [
+    {
+      "from": [
+        6.982,
+        0,
+        9
+      ],
+      "to": [
+        9.018,
+        16,
+        16
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            7,
+            0,
+            0,
+            16
+          ],
+          "texture": "minecraft:block/lecani_glass/glint_1"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            7,
+            16
+          ],
+          "texture": "minecraft:block/lecani_glass/glint_1"
+        }
+      }
+    }
+  ]
+}

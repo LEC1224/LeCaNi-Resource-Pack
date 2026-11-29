@@ -14,6 +14,7 @@ from PIL import Image
 
 from build import Vanilla
 from held_tools import HAND_VIEWS, TIERS, TOOLS, MODEL_DIR
+from panes import PANES
 from server import TEX,CTM,PAINTINGS
 from sprites import animation_grid
 
@@ -153,17 +154,29 @@ def validate(bundle,source,van):
         def resolve(rid,folder):
             return "assets/minecraft/"+folder+"/"+rid.split(":")[-1]+".json"
         for n in models:
-            states=json.loads(z.read(n))["variants"]
-            for cond,opts in states.items():
-                if cond=="snowy=true":continue
-                assert isinstance(opts,list) and len(opts)==4
-                for opt in opts:
+            state=json.loads(z.read(n))
+            options=list(state.get("variants",{}).values())+[p["apply"] for p in state.get("multipart",[])]
+            for opts in options:
+                for opt in opts if isinstance(opts,list) else [opts]:
                     modelkey=resolve(opt["model"],"models");assert modelkey in paths|van.names
                     model=json.loads(z.read(modelkey)) if modelkey in paths else van.obj(modelkey)
                     for k,v in model.get("textures",{}).items():
                         if not v.startswith("#"):assert TEX+v.split(":")[-1]+".png" in paths|van.names
+        for block in PANES:
+            name=block+"_pane"; key="assets/minecraft/blockstates/"+name+".json"
+            before=van.obj(key)["multipart"]; actual=json.loads(z.read(key))["multipart"]
+            assert actual[:len(before)]==before and len(actual)==len(before)+4
+            for rule in actual[len(before):]:
+                assert [v["weight"] for v in rule["apply"]]==[9,2,1]
+            tint=tile("lecani_glass/"+block+"_body")
+            assert len(np.unique(tint.reshape(-1,4),axis=0))==1
+            rim=tile(name+"_top")
+            assert rim[:,28:36,3].min()>0 and rim[:,:28,3].max()==rim[:,36:,3].max()==0
+        for i in (1,2):
+            a=tile("lecani_glass/glint_"+str(i))
+            assert 10<np.count_nonzero(a[:,:,3])<64 and a[:,:,3].max()>=128
     print(json.dumps(dict(source_pngs=len(audit),layered_sources=len(layers),vanilla_textures=len(cov),ctm_states=checked_ctm,
-        animation_sheets=frames,held_tool_models=held,palette_templates=paletted,weighted_blocks=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
+        animation_sheets=frames,held_tool_models=held,connected_pane_colors=len(PANES),palette_templates=paletted,custom_blockstates=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
         full_stone_brick_texels=[64,32],deepslate_tile_texels=[16,8],zip_bytes=bundle.stat().st_size,sha1=hashlib.sha1(bundle.read_bytes()).hexdigest()),indent=2))
 
 if __name__=="__main__":

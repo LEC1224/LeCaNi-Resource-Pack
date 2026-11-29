@@ -112,6 +112,7 @@ def write_ctm(source,out):
             emitted[src.relative_to(source).as_posix()]=(destname.relative_to(out).as_posix(),signature)
         for target in [block]+([] if block=="tinted_glass" else [block+"_pane"]):
             rule=["matchBlocks=minecraft:"+target,"method=ctm","tiles=0-46","connect=block"]
-            if target.endswith("_pane"):rule.append("faces=sides")
+            if target.endswith("_pane"):
+                rule.extend(["matchTiles=minecraft:block/lecani_glass/"+block+"_body","faces=sides"])
             (dest/(target+".properties")).write_text("\n".join(rule)+"\n",encoding="ascii")
     return emitted

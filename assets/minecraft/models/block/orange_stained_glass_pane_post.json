@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/lecani_glass/sheet_post",
+  "textures": {
+    "pane": "minecraft:block/lecani_glass/orange_stained_glass_body",
+    "edge": "minecraft:block/orange_stained_glass_pane_top"
+  }
+}
