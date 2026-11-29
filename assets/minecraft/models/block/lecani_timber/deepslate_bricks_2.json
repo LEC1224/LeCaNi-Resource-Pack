@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/deepslate_bricks",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/deepslate_bricks_2"
+  }
+}

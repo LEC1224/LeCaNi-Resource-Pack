@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/pale_oak_fence_gate_wall",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/pale_oak_planks_7"
+  }
+}

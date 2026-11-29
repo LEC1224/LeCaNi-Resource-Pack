@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/bamboo_mosaic",
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_1",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_2",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_3",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_4",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_5",
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_6",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_7",
+        "weight": 1
+      }
+    ]
+  }
+}

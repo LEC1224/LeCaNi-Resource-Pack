@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/birch_button",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/birch_planks_2"
+  }
+}

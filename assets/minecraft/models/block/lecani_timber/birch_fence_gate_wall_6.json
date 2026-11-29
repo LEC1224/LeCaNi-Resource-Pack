@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/birch_fence_gate_wall",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/birch_planks_6"
+  }
+}

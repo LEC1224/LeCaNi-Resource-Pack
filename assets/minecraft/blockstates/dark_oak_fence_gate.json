@@ -1,0 +1,772 @@
+{
+  "variants": {
+    "facing=east,in_wall=false,open=false": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate",
+        "uvlock": true,
+        "y": 270,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_1",
+        "uvlock": true,
+        "y": 270,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_2",
+        "uvlock": true,
+        "y": 270,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_3",
+        "uvlock": true,
+        "y": 270,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_4",
+        "uvlock": true,
+        "y": 270,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_5",
+        "uvlock": true,
+        "y": 270,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_6",
+        "uvlock": true,
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_7",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      }
+    ],
+    "facing=east,in_wall=false,open=true": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_open",
+        "uvlock": true,
+        "y": 270,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_1",
+        "uvlock": true,
+        "y": 270,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_2",
+        "uvlock": true,
+        "y": 270,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_3",
+        "uvlock": true,
+        "y": 270,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_4",
+        "uvlock": true,
+        "y": 270,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_5",
+        "uvlock": true,
+        "y": 270,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_6",
+        "uvlock": true,
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_7",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      }
+    ],
+    "facing=east,in_wall=true,open=false": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_wall",
+        "uvlock": true,
+        "y": 270,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_1",
+        "uvlock": true,
+        "y": 270,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_2",
+        "uvlock": true,
+        "y": 270,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_3",
+        "uvlock": true,
+        "y": 270,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_4",
+        "uvlock": true,
+        "y": 270,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_5",
+        "uvlock": true,
+        "y": 270,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_6",
+        "uvlock": true,
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_7",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      }
+    ],
+    "facing=east,in_wall=true,open=true": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_wall_open",
+        "uvlock": true,
+        "y": 270,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_1",
+        "uvlock": true,
+        "y": 270,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_2",
+        "uvlock": true,
+        "y": 270,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_3",
+        "uvlock": true,
+        "y": 270,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_4",
+        "uvlock": true,
+        "y": 270,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_5",
+        "uvlock": true,
+        "y": 270,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_6",
+        "uvlock": true,
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_7",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      }
+    ],
+    "facing=north,in_wall=false,open=false": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate",
+        "uvlock": true,
+        "y": 180,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_1",
+        "uvlock": true,
+        "y": 180,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_2",
+        "uvlock": true,
+        "y": 180,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_3",
+        "uvlock": true,
+        "y": 180,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_4",
+        "uvlock": true,
+        "y": 180,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_5",
+        "uvlock": true,
+        "y": 180,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_6",
+        "uvlock": true,
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_7",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      }
+    ],
+    "facing=north,in_wall=false,open=true": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_open",
+        "uvlock": true,
+        "y": 180,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_1",
+        "uvlock": true,
+        "y": 180,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_2",
+        "uvlock": true,
+        "y": 180,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_3",
+        "uvlock": true,
+        "y": 180,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_4",
+        "uvlock": true,
+        "y": 180,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_5",
+        "uvlock": true,
+        "y": 180,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_6",
+        "uvlock": true,
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_7",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      }
+    ],
+    "facing=north,in_wall=true,open=false": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_wall",
+        "uvlock": true,
+        "y": 180,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_1",
+        "uvlock": true,
+        "y": 180,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_2",
+        "uvlock": true,
+        "y": 180,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_3",
+        "uvlock": true,
+        "y": 180,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_4",
+        "uvlock": true,
+        "y": 180,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_5",
+        "uvlock": true,
+        "y": 180,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_6",
+        "uvlock": true,
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_7",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      }
+    ],
+    "facing=north,in_wall=true,open=true": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_wall_open",
+        "uvlock": true,
+        "y": 180,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_1",
+        "uvlock": true,
+        "y": 180,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_2",
+        "uvlock": true,
+        "y": 180,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_3",
+        "uvlock": true,
+        "y": 180,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_4",
+        "uvlock": true,
+        "y": 180,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_5",
+        "uvlock": true,
+        "y": 180,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_6",
+        "uvlock": true,
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_7",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      }
+    ],
+    "facing=south,in_wall=false,open=false": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate",
+        "uvlock": true,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_1",
+        "uvlock": true,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_2",
+        "uvlock": true,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_3",
+        "uvlock": true,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_4",
+        "uvlock": true,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_5",
+        "uvlock": true,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_6",
+        "uvlock": true,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_7",
+        "uvlock": true,
+        "weight": 1
+      }
+    ],
+    "facing=south,in_wall=false,open=true": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_open",
+        "uvlock": true,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_1",
+        "uvlock": true,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_2",
+        "uvlock": true,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_3",
+        "uvlock": true,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_4",
+        "uvlock": true,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_5",
+        "uvlock": true,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_6",
+        "uvlock": true,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_7",
+        "uvlock": true,
+        "weight": 1
+      }
+    ],
+    "facing=south,in_wall=true,open=false": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_wall",
+        "uvlock": true,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_1",
+        "uvlock": true,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_2",
+        "uvlock": true,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_3",
+        "uvlock": true,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_4",
+        "uvlock": true,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_5",
+        "uvlock": true,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_6",
+        "uvlock": true,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_7",
+        "uvlock": true,
+        "weight": 1
+      }
+    ],
+    "facing=south,in_wall=true,open=true": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_wall_open",
+        "uvlock": true,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_1",
+        "uvlock": true,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_2",
+        "uvlock": true,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_3",
+        "uvlock": true,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_4",
+        "uvlock": true,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_5",
+        "uvlock": true,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_6",
+        "uvlock": true,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_7",
+        "uvlock": true,
+        "weight": 1
+      }
+    ],
+    "facing=west,in_wall=false,open=false": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate",
+        "uvlock": true,
+        "y": 90,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_1",
+        "uvlock": true,
+        "y": 90,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_2",
+        "uvlock": true,
+        "y": 90,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_3",
+        "uvlock": true,
+        "y": 90,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_4",
+        "uvlock": true,
+        "y": 90,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_5",
+        "uvlock": true,
+        "y": 90,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_6",
+        "uvlock": true,
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_7",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      }
+    ],
+    "facing=west,in_wall=false,open=true": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_open",
+        "uvlock": true,
+        "y": 90,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_1",
+        "uvlock": true,
+        "y": 90,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_2",
+        "uvlock": true,
+        "y": 90,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_3",
+        "uvlock": true,
+        "y": 90,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_4",
+        "uvlock": true,
+        "y": 90,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_5",
+        "uvlock": true,
+        "y": 90,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_6",
+        "uvlock": true,
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_open_7",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      }
+    ],
+    "facing=west,in_wall=true,open=false": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_wall",
+        "uvlock": true,
+        "y": 90,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_1",
+        "uvlock": true,
+        "y": 90,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_2",
+        "uvlock": true,
+        "y": 90,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_3",
+        "uvlock": true,
+        "y": 90,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_4",
+        "uvlock": true,
+        "y": 90,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_5",
+        "uvlock": true,
+        "y": 90,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_6",
+        "uvlock": true,
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_7",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      }
+    ],
+    "facing=west,in_wall=true,open=true": [
+      {
+        "model": "minecraft:block/dark_oak_fence_gate_wall_open",
+        "uvlock": true,
+        "y": 90,
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_1",
+        "uvlock": true,
+        "y": 90,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_2",
+        "uvlock": true,
+        "y": 90,
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_3",
+        "uvlock": true,
+        "y": 90,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_4",
+        "uvlock": true,
+        "y": 90,
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_5",
+        "uvlock": true,
+        "y": 90,
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_6",
+        "uvlock": true,
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/dark_oak_fence_gate_wall_open_7",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      }
+    ]
+  }
+}

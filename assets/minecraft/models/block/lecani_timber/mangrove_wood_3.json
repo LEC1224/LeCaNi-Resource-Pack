@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/mangrove_wood",
+  "textures": {
+    "end": "minecraft:block/lecani_timber/mangrove_log_3",
+    "side": "minecraft:block/lecani_timber/mangrove_log_3"
+  }
+}

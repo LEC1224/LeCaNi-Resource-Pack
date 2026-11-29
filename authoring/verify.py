@@ -16,6 +16,8 @@ from build import Vanilla
 from held_tools import HAND_VIEWS, TIERS, TOOLS, MODEL_DIR
 from masonry import STONE, SLATE
 from panes import PANES
+from materials import WOODS
+from timber import WEIGHTS
 from server import TEX,CTM,PAINTINGS
 from sprites import animation_grid
 
@@ -180,8 +182,29 @@ def validate(bundle,source,van):
         for i in (1,2):
             a=tile("lecani_glass/glint_"+str(i))
             assert 10<np.count_nonzero(a[:,:,3])<64 and a[:,:,3].max()>=128
+        for wood in WOODS:
+            name=wood+"_planks"
+            variants=json.loads(z.read("assets/minecraft/blockstates/"+name+".json"))["variants"][""]
+            assert [v["weight"] for v in variants]==list(WEIGHTS)
+            boards=[tile(name)]+[tile("lecani_timber/"+name+"_"+str(i)) for i in range(1,len(WEIGHTS))]
+            assert len({b.tobytes() for b in boards})==len(boards)
+            for b in boards:
+                assert np.array_equal(b[:,0],boards[0][:,-1])
+        for name in ("oak_stairs","oak_slab","oak_fence","oak_fence_gate","oak_log","deepslate_brick_wall"):
+            p="assets/minecraft/blockstates/"+name+".json"
+            old=van.obj(p);new=json.loads(z.read(p))
+            if "multipart" in old:
+                assert [v.get("when") for v in old["multipart"]]==[v.get("when") for v in new["multipart"]]
+                original=[v["apply"] for v in old["multipart"]];after=[v["apply"] for v in new["multipart"]]
+            else:
+                assert old["variants"].keys()==new["variants"].keys()
+                original=list(old["variants"].values());after=list(new["variants"].values())
+            for before,choices in zip(original,after):
+                base=before if isinstance(before,dict) else before[0]
+                assert choices[0]["model"]==base["model"]
+                assert all(all(v.get(k)==base.get(k) for k in ("x","y","uvlock")) for v in choices)
     print(json.dumps(dict(source_pngs=len(audit),layered_sources=len(layers),vanilla_textures=len(cov),ctm_states=checked_ctm,
-        animation_sheets=frames,held_tool_models=held,connected_pane_colors=len(PANES),palette_templates=paletted,custom_blockstates=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
+        animation_sheets=frames,held_tool_models=held,connected_pane_colors=len(PANES),plank_variants_per_species=len(WEIGHTS),palette_templates=paletted,custom_blockstates=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
         full_stone_brick_texels=[64,32],deepslate_brick_texels=[64,32],cobblestone_courses=3,deepslate_tile_texels=[16,8],zip_bytes=bundle.stat().st_size,sha1=hashlib.sha1(bundle.read_bytes()).hexdigest()),indent=2))
 
 if __name__=="__main__":

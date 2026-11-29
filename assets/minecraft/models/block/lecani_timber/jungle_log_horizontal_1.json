@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/jungle_log_horizontal",
+  "textures": {
+    "side": "minecraft:block/lecani_timber/jungle_log_1"
+  }
+}

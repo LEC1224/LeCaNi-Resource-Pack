@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/mossy_cobblestone_stairs_inner",
+  "textures": {
+    "bottom": "minecraft:block/lecani_variants/mossy_cobblestone_1",
+    "side": "minecraft:block/lecani_variants/mossy_cobblestone_1",
+    "top": "minecraft:block/lecani_variants/mossy_cobblestone_1"
+  }
+}

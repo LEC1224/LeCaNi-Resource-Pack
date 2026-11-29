@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/crimson_stairs_inner",
+  "textures": {
+    "bottom": "minecraft:block/lecani_timber/crimson_planks_7",
+    "side": "minecraft:block/lecani_timber/crimson_planks_7",
+    "top": "minecraft:block/lecani_timber/crimson_planks_7"
+  }
+}

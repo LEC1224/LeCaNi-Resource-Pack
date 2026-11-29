@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cherry_pressure_plate",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/cherry_planks_7"
+  }
+}

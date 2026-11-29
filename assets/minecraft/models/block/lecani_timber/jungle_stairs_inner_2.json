@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/jungle_stairs_inner",
+  "textures": {
+    "bottom": "minecraft:block/lecani_timber/jungle_planks_2",
+    "side": "minecraft:block/lecani_timber/jungle_planks_2",
+    "top": "minecraft:block/lecani_timber/jungle_planks_2"
+  }
+}

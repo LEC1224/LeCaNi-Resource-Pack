@@ -1,0 +1,252 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "minecraft:block/jungle_fence_post",
+          "weight": 8
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_post_1",
+          "weight": 7
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_post_2",
+          "weight": 7
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_post_3",
+          "weight": 6
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_post_4",
+          "weight": 6
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_post_5",
+          "weight": 5
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_post_6",
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_post_7",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "minecraft:block/jungle_fence_side",
+          "uvlock": true,
+          "weight": 8
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_1",
+          "uvlock": true,
+          "weight": 7
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_2",
+          "uvlock": true,
+          "weight": 7
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_3",
+          "uvlock": true,
+          "weight": 6
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_4",
+          "uvlock": true,
+          "weight": 6
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_5",
+          "uvlock": true,
+          "weight": 5
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_6",
+          "uvlock": true,
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_7",
+          "uvlock": true,
+          "weight": 1
+        }
+      ],
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "minecraft:block/jungle_fence_side",
+          "uvlock": true,
+          "y": 90,
+          "weight": 8
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_1",
+          "uvlock": true,
+          "y": 90,
+          "weight": 7
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_2",
+          "uvlock": true,
+          "y": 90,
+          "weight": 7
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_3",
+          "uvlock": true,
+          "y": 90,
+          "weight": 6
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_4",
+          "uvlock": true,
+          "y": 90,
+          "weight": 6
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_5",
+          "uvlock": true,
+          "y": 90,
+          "weight": 5
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_6",
+          "uvlock": true,
+          "y": 90,
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_7",
+          "uvlock": true,
+          "y": 90,
+          "weight": 1
+        }
+      ],
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "minecraft:block/jungle_fence_side",
+          "uvlock": true,
+          "y": 180,
+          "weight": 8
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_1",
+          "uvlock": true,
+          "y": 180,
+          "weight": 7
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_2",
+          "uvlock": true,
+          "y": 180,
+          "weight": 7
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_3",
+          "uvlock": true,
+          "y": 180,
+          "weight": 6
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_4",
+          "uvlock": true,
+          "y": 180,
+          "weight": 6
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_5",
+          "uvlock": true,
+          "y": 180,
+          "weight": 5
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_6",
+          "uvlock": true,
+          "y": 180,
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_7",
+          "uvlock": true,
+          "y": 180,
+          "weight": 1
+        }
+      ],
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "minecraft:block/jungle_fence_side",
+          "uvlock": true,
+          "y": 270,
+          "weight": 8
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_1",
+          "uvlock": true,
+          "y": 270,
+          "weight": 7
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_2",
+          "uvlock": true,
+          "y": 270,
+          "weight": 7
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_3",
+          "uvlock": true,
+          "y": 270,
+          "weight": 6
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_4",
+          "uvlock": true,
+          "y": 270,
+          "weight": 6
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_5",
+          "uvlock": true,
+          "y": 270,
+          "weight": 5
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_6",
+          "uvlock": true,
+          "y": 270,
+          "weight": 2
+        },
+        {
+          "model": "minecraft:block/lecani_timber/jungle_fence_side_7",
+          "uvlock": true,
+          "y": 270,
+          "weight": 1
+        }
+      ],
+      "when": {
+        "west": "true"
+      }
+    }
+  ]
+}

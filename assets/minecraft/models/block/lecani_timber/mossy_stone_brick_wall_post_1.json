@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/mossy_stone_brick_wall_post",
+  "textures": {
+    "wall": "minecraft:block/lecani_variants/mossy_stone_bricks_1"
+  }
+}

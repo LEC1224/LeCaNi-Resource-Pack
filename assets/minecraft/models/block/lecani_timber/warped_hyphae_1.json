@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/warped_hyphae",
+  "textures": {
+    "end": "minecraft:block/lecani_timber/warped_stem_1",
+    "side": "minecraft:block/lecani_timber/warped_stem_1"
+  }
+}

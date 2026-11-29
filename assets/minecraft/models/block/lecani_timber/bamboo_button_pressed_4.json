@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/bamboo_button_pressed",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/bamboo_planks_4"
+  }
+}

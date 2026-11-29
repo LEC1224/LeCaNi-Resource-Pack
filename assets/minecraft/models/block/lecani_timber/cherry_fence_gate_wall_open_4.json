@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cherry_fence_gate_wall_open",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/cherry_planks_4"
+  }
+}

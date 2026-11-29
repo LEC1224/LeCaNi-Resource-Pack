@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cobblestone_wall_post",
+  "textures": {
+    "wall": "minecraft:block/lecani_variants/cobblestone_1"
+  }
+}

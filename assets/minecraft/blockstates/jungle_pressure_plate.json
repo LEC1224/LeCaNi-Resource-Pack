@@ -1,0 +1,72 @@
+{
+  "variants": {
+    "powered=false": [
+      {
+        "model": "minecraft:block/jungle_pressure_plate",
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_1",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_2",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_3",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_4",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_5",
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_6",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_7",
+        "weight": 1
+      }
+    ],
+    "powered=true": [
+      {
+        "model": "minecraft:block/jungle_pressure_plate_down",
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_down_1",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_down_2",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_down_3",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_down_4",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_down_5",
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_down_6",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/jungle_pressure_plate_down_7",
+        "weight": 1
+      }
+    ]
+  }
+}

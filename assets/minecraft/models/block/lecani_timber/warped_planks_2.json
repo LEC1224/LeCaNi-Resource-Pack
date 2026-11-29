@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/warped_planks",
+  "textures": {
+    "all": "minecraft:block/lecani_timber/warped_planks_2"
+  }
+}

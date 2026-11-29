@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/oak_fence_post",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/oak_planks_7"
+  }
+}

@@ -203,13 +203,9 @@ class Materials:
             base="sandstone_top" if "sandstone" in k else "coarse_dirt"
             return rgba(match_color(surface(base),self.tone(k),.92))
         for wood in WOODS:
-            if k==wood+"_planks":
-                if wood=="oak":
-                    a=surface("hearth_oak_planks",False)
-                    a=match_color(a,(np.array([173,125,66])+rgb(master("honey_oak_planks")).mean((0,1)))/2,.51)
-                elif wood in ("crimson","warped"):a=match_color(surface("mangrove_planks",False),self.tone(k))
-                else:a=match_color(surface(k,False),self.tone(k),.52)
-                return rgba(a)
+            if k==wood+"_planks" or k=="bamboo_mosaic":
+                from timber import boards
+                return boards(wood if k!="bamboo_mosaic" else k,0,self)
             if k in (wood+"_log",wood+"_log_top","stripped_"+wood+"_log","stripped_"+wood+"_log_top",wood+"_stem",wood+"_stem_top","stripped_"+wood+"_stem","stripped_"+wood+"_stem_top"):
                 if k.endswith("_top"):a=rgb(master("hearth_oak_log_top" if wood in ("oak","dark_oak","mangrove","crimson") else "honey_oak_log_top"));a=match_color(a,self.tone(k),.77)
                 elif k.startswith("stripped_"):

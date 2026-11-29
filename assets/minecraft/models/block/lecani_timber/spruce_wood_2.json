@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/spruce_wood",
+  "textures": {
+    "end": "minecraft:block/lecani_timber/spruce_log_2",
+    "side": "minecraft:block/lecani_timber/spruce_log_2"
+  }
+}

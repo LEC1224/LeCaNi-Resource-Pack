@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crimson_stem",
+  "textures": {
+    "side": "minecraft:block/lecani_timber/crimson_stem_1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/bamboo_slab",
+  "textures": {
+    "bottom": "minecraft:block/lecani_timber/bamboo_planks_2",
+    "side": "minecraft:block/lecani_timber/bamboo_planks_2",
+    "top": "minecraft:block/lecani_timber/bamboo_planks_2"
+  }
+}

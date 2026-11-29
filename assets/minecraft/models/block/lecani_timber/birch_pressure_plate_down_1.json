@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/birch_pressure_plate_down",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/birch_planks_1"
+  }
+}

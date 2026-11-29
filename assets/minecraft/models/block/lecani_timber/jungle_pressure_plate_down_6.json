@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/jungle_pressure_plate_down",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/jungle_planks_6"
+  }
+}

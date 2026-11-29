@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/spruce_planks",
+  "textures": {
+    "all": "minecraft:block/lecani_timber/spruce_planks_7"
+  }
+}

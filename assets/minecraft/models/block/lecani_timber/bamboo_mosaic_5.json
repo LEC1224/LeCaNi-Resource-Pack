@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/bamboo_mosaic",
+  "textures": {
+    "all": "minecraft:block/lecani_timber/bamboo_mosaic_5"
+  }
+}

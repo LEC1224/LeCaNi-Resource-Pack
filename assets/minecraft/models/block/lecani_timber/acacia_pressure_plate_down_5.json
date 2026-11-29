@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/acacia_pressure_plate_down",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/acacia_planks_5"
+  }
+}

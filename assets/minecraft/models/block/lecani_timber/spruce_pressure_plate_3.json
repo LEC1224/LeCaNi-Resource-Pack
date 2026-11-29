@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/spruce_pressure_plate",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/spruce_planks_3"
+  }
+}

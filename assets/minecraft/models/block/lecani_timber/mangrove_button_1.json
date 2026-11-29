@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/mangrove_button",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/mangrove_planks_1"
+  }
+}

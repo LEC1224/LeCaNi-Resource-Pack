@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cherry_log_x",
+  "textures": {
+    "side": "minecraft:block/lecani_timber/cherry_log_2"
+  }
+}

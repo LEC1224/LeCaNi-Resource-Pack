@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crimson_fence_gate",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/crimson_planks_7"
+  }
+}

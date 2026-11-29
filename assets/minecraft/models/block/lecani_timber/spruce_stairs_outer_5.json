@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/spruce_stairs_outer",
+  "textures": {
+    "bottom": "minecraft:block/lecani_timber/spruce_planks_5",
+    "side": "minecraft:block/lecani_timber/spruce_planks_5",
+    "top": "minecraft:block/lecani_timber/spruce_planks_5"
+  }
+}

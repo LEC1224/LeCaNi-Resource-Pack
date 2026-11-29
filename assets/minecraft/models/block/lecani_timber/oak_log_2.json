@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/oak_log",
+  "textures": {
+    "side": "minecraft:block/lecani_timber/oak_log_2"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/acacia_planks",
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/acacia_planks_1",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/acacia_planks_2",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/acacia_planks_3",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/acacia_planks_4",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/acacia_planks_5",
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/acacia_planks_6",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/acacia_planks_7",
+        "weight": 1
+      }
+    ]
+  }
+}

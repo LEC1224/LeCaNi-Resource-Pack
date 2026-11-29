@@ -1,0 +1,106 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "minecraft:block/spruce_slab",
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_1",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_2",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_3",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_4",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_5",
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_6",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_7",
+        "weight": 1
+      }
+    ],
+    "type=double": [
+      {
+        "model": "minecraft:block/spruce_planks",
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_planks_1",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_planks_2",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_planks_3",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_planks_4",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_planks_5",
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_planks_6",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_planks_7",
+        "weight": 1
+      }
+    ],
+    "type=top": [
+      {
+        "model": "minecraft:block/spruce_slab_top",
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_top_1",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_top_2",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_top_3",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_top_4",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_top_5",
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_top_6",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/spruce_slab_top_7",
+        "weight": 1
+      }
+    ]
+  }
+}

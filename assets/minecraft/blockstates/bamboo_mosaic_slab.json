@@ -1,0 +1,106 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "minecraft:block/bamboo_mosaic_slab",
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_1",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_2",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_3",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_4",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_5",
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_6",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_7",
+        "weight": 1
+      }
+    ],
+    "type=double": [
+      {
+        "model": "minecraft:block/bamboo_mosaic",
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_1",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_2",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_3",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_4",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_5",
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_6",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_7",
+        "weight": 1
+      }
+    ],
+    "type=top": [
+      {
+        "model": "minecraft:block/bamboo_mosaic_slab_top",
+        "weight": 8
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_top_1",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_top_2",
+        "weight": 7
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_top_3",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_top_4",
+        "weight": 6
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_top_5",
+        "weight": 5
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_top_6",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_timber/bamboo_mosaic_slab_top_7",
+        "weight": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/jungle_wood",
+  "textures": {
+    "end": "minecraft:block/lecani_timber/jungle_log_2",
+    "side": "minecraft:block/lecani_timber/jungle_log_2"
+  }
+}

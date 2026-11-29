@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/warped_fence_gate_open",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/warped_planks_1"
+  }
+}

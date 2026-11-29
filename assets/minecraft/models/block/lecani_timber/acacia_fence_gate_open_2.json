@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/acacia_fence_gate_open",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/acacia_planks_2"
+  }
+}

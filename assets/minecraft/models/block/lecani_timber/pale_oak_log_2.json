@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/pale_oak_log",
+  "textures": {
+    "side": "minecraft:block/lecani_timber/pale_oak_log_2"
+  }
+}

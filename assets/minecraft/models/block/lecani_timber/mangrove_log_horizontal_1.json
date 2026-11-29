@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/mangrove_log_horizontal",
+  "textures": {
+    "side": "minecraft:block/lecani_timber/mangrove_log_1"
+  }
+}

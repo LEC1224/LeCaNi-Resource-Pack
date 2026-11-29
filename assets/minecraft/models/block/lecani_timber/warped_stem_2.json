@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/warped_stem",
+  "textures": {
+    "side": "minecraft:block/lecani_timber/warped_stem_2"
+  }
+}

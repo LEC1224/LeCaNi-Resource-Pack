@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/jungle_button",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/jungle_planks_7"
+  }
+}

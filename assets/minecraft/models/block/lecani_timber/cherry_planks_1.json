@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cherry_planks",
+  "textures": {
+    "all": "minecraft:block/lecani_timber/cherry_planks_1"
+  }
+}

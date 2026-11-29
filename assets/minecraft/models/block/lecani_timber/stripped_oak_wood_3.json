@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/stripped_oak_wood",
+  "textures": {
+    "end": "minecraft:block/lecani_timber/stripped_oak_log_3",
+    "side": "minecraft:block/lecani_timber/stripped_oak_log_3"
+  }
+}

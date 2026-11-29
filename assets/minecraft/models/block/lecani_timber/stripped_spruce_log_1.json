@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/stripped_spruce_log",
+  "textures": {
+    "side": "minecraft:block/lecani_timber/stripped_spruce_log_1"
+  }
+}

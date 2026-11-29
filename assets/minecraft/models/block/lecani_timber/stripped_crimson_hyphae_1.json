@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/stripped_crimson_hyphae",
+  "textures": {
+    "end": "minecraft:block/lecani_timber/stripped_crimson_stem_1",
+    "side": "minecraft:block/lecani_timber/stripped_crimson_stem_1"
+  }
+}

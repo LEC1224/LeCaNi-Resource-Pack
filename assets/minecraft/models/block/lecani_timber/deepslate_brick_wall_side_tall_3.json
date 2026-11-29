@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/deepslate_brick_wall_side_tall",
+  "textures": {
+    "wall": "minecraft:block/lecani_variants/deepslate_bricks_3"
+  }
+}

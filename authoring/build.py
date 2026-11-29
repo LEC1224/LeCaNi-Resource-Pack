@@ -17,6 +17,7 @@ from details import workshop,standard_tool
 from masonry import MASONRY, dressed
 from held_tools import write_tools
 from panes import write_panes
+from timber import write_timber
 from materials import Materials,NATURAL_VARIANTS,variants,rgb,rgba,byte,lum,X,Y,close_edges,match_color,surface
 from server import TEX,ARMOR,HUD,BUTTONS,PAINTINGS,print_painting,colosseum,special_block,write_ctm,write_languages
 from sprites import render_asset,raster,palette_scale,animation_grid
@@ -194,6 +195,7 @@ def build(args):
                 write_json(out/(path+".mcmeta"),meta)
         coverage.append((path,"{}x{}".format(*ref.size),"{}x{}".format(*im.size) if im is not None else "inherited",method))
     count,models=variation_models(van,out,mat)
+    write_timber(out,van,mat,write_json,save)
     write_tools(out,van,write_json)
     ctm=write_ctm(source,out);write_panes(out,van,source,write_json,save);write_languages(out)
     rows=audit(source,van,out,ctm)

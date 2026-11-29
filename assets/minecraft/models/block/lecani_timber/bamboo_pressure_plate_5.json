@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/bamboo_pressure_plate",
+  "textures": {
+    "texture": "minecraft:block/lecani_timber/bamboo_planks_5"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cherry_stairs_outer",
+  "textures": {
+    "bottom": "minecraft:block/lecani_timber/cherry_planks_7",
+    "side": "minecraft:block/lecani_timber/cherry_planks_7",
+    "top": "minecraft:block/lecani_timber/cherry_planks_7"
+  }
+}
