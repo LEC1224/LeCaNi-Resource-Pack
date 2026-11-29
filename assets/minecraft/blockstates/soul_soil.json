@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/soul_soil"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/soul_soil_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/soul_soil_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/soul_soil_3"
+      }
+    ]
+  }
+}

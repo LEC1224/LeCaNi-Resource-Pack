@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/granite",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/granite_2"
+  }
+}

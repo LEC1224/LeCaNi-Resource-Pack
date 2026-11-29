@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/soul_soil",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/soul_soil_2"
+  }
+}

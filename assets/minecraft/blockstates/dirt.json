@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/dirt"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/dirt_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/dirt_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/dirt_3"
+      }
+    ]
+  }
+}

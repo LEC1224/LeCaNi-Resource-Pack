@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/calcite",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/calcite_3"
+  }
+}

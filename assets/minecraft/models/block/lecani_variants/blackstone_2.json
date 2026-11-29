@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/blackstone",
+  "textures": {
+    "end": "minecraft:block/lecani_variants/blackstone_top_2",
+    "side": "minecraft:block/lecani_variants/blackstone_2"
+  }
+}

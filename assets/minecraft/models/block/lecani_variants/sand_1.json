@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/sand",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/sand_1"
+  }
+}

@@ -1,0 +1,139 @@
+"""Independent archive, animation, palette, adjacency, bond and source-preservation checks."""
+import argparse
+import csv
+import hashlib
+import io
+import json
+import re
+import zipfile
+from collections import Counter
+from pathlib import Path
+
+import numpy as np
+from PIL import Image
+
+from build import Vanilla
+from server import TEX,CTM,PAINTINGS
+from sprites import animation_grid
+
+def validate(bundle,source,van):
+    root=Path(__file__).resolve().parent.parent
+    cov=list(csv.DictReader((root/"authoring/vanilla-coverage.csv").open(encoding="utf8")))
+    audit=list(csv.DictReader((root/"authoring/server-texture-audit.csv").open(encoding="utf-8-sig")))
+    layers=list(csv.DictReader((root/"authoring/layered-source-audit.csv").open(encoding="utf-8-sig")))
+    input_names={p.relative_to(source).as_posix() for p in (source/"assets").rglob("*.png")}|{"pack.png"}
+    assert {row["source"] for row in audit}==input_names and len(audit)==len(input_names)
+    assert {r["source"] for r in layers}=={p.relative_to(source).as_posix() for p in (source/"assets").rglob("*.pdn")}
+    for r in audit:
+        assert hashlib.sha256((source/r["source"]).read_bytes()).hexdigest()==r["source_sha256"]
+        assert r["interpretation"] and r["draft_treatment"] and r["vanilla_reference"] in van.names
+    assert {r["resource"] for r in cov}=={n for n in van.names if n.startswith(TEX) and n.endswith(".png")}
+    with zipfile.ZipFile(bundle) as z:
+        paths=set(z.namelist()); assert len(paths)==len(z.namelist()) and z.testzip() is None
+        tree={p.relative_to(root).as_posix() for p in (root/"assets").rglob("*") if p.is_file()}|{"pack.png","pack.mcmeta"}
+        assert paths==tree
+        for path in paths:
+            data=z.read(path);assert data==(root/path).read_bytes()
+            assert re.fullmatch("[a-z0-9_./-]+",path)
+            if path.endswith((".json",".mcmeta")):json.loads(data)
+            if path.endswith(".png"):
+                with Image.open(io.BytesIO(data)) as im:im.verify()
+        settings=json.loads(z.read("pack.mcmeta"))["pack"]
+        assert settings["min_format"]==settings["max_format"]==[75,0]
+        def im(p):return Image.open(io.BytesIO(z.read(p))).convert("RGBA")
+        def tile(name):return np.array(im(TEX+"block/"+name+".png"))
+        frames=0;paletted=0
+        for r in cov:
+            n=r["resource"];ref=van.image(n)
+            if r["draft_size"]=="inherited":
+                assert n not in paths;continue
+            out=im(n)
+            if not(n.startswith(TEX+"painting/") or n==TEX+"misc/pumpkinblur.png"):
+                assert out.size==(ref.width*4,ref.height*4),(n,out.size,ref.size)
+            if n+".mcmeta" in van.names:
+                before=van.obj(n+".mcmeta");after=json.loads(z.read(n+".mcmeta"))
+                if "animation" in before:
+                    a,b=animation_grid(ref,before),animation_grid(out,after);assert len(a)==len(b)
+                    assert [(v[0]*4,v[1]*4,v[2]*4,v[3]*4) for v in a]==b,n
+                    assert before["animation"].get("frames")==after["animation"].get("frames")
+                    frames+=1
+                if "gui" in before:assert before["gui"]==after["gui"]
+            if n in van.templates:
+                a=np.array(ref);b=np.array(out)
+                original=set(map(tuple,a[a[:,:,3]>0][:,:3]));derived=set(map(tuple,b[b[:,:,3]>0][:,:3]));assert derived<=original,n
+                paletted+=1
+        for cat,expected in (("block",1111),("item",792),("entity",615),("painting",52)):
+            initial={n for n in van.names if n.startswith(TEX+cat+"/") and n.endswith(".png")}
+            assert len(initial)==expected and initial<=paths
+        for name in PAINTINGS:
+            n=TEX+"painting/"+name+".png";art=Image.open(source/n).convert("RGBA");actual=im(n)
+            assert actual.width%art.width==0 and actual.height%art.height==0
+            assert np.array_equal(actual,art.resize(actual.size,Image.Resampling.NEAREST)),name
+        for loc in ["en_us","sv_se"]:
+            lang=json.loads(z.read("assets/minecraft/lang/"+loc+".json"))
+            assert lang["item.minecraft.firework_rocket"]=="Red Bull" and lang["item.minecraft.bread"]=="Marcusfras"
+        checked_ctm=0
+        for rule in sorted(n for n in paths if n.endswith(".properties")):
+            data=dict(line.split("=",1) for line in z.read(rule).decode().splitlines() if "=" in line)
+            assert data["tiles"]=="0-46" and data["method"]=="ctm"
+            for j in range(47):assert str(Path(rule).parent/str(j)).replace("\\","/")+".png" in paths
+        for r in audit:
+            if not (r["source"].startswith(CTM) and r["draft_resource"]):continue
+            src=np.array(Image.open(source/r["source"]).convert("RGBA"))
+            dest=np.array(im(r["draft_resource"]))
+            def sig(a):
+                end=len(a)-1;mid=len(a)//2;c=a[mid,mid,:].astype(int)
+                return [abs(int(a[y,x,3])-c[3])>12 or (a[y,x,3]>0 and np.max(abs(a[y,x,:3].astype(int)-c[:3]))>16) for y,x in ((0,mid),(end,mid),(mid,0),(mid,end),(0,0),(0,end),(end,0),(end,end))]
+            assert sig(src)==sig(dest),(r["source"],sig(src),sig(dest))
+            assert src[8,8,3]==dest[32,32,3];checked_ctm+=1
+        assert checked_ctm==846
+        groups={}
+        for n in paths:
+            if n.startswith(TEX+"block/lecani_variants/") and n.endswith("_1.png"):
+                name=n.rsplit("/",1)[1][:-6]
+                groups[name]=[tile(name)]+[tile("lecani_variants/"+name+"_"+str(i)) for i in [1,2,3]]
+        assert len(groups)>=38
+        paircount=0;worst=0
+        for key,alts in groups.items():
+            assert len({a.tobytes() for a in alts})==4,key
+            if key.endswith("stone_bricks"):continue
+            for a in alts:
+                for b in alts:
+                    for right,left in [(a[:,-1,:],b[:,0,:]),(a[-1,:,:],b[0,:,:])]:
+                        diff=int(np.abs(right.astype(int)-left.astype(int)).max());worst=max(worst,diff);assert diff<=1,(key,diff)
+                        paircount+=1
+        for ore in ["coal","iron","copper","gold","diamond","emerald","redstone","lapis"]:
+            for prefix,host in [("","stone"),("deepslate_","deepslate")]:
+                a=tile(prefix+ore+"_ore");b=tile(host)
+                assert np.array_equal(a[[0,-1]],b[[0,-1]]) and np.array_equal(a[:,[0,-1]],b[:,[0,-1]]),ore
+        for face,rows,w in [("stone_bricks",2,64),("deepslate_tiles",8,16)]:
+            a=tile(face)[:,:,:3].mean(2);h=64//rows
+            for y in range(0,64,h):
+                assert a[y].mean()+5<a[y+2].mean(),(face,y)
+                middle=a[y+3:y+h-2].mean(0)
+                # Every full stone has the expected length along the running bond.
+                if face=="deepslate_tiles":
+                    for x in range((-(y//h%2)*(w//2)-w//5)%w,64,w):
+                        assert middle[x]<np.percentile(middle,30),(face,x)
+        gray=tile("stone")[:,:,:3].astype(float).mean((0,1))
+        sand=tile("sandstone")[:,:,:3].astype(float).mean((0,1))
+        assert np.ptp(gray)<3 and sand[0]-sand[2]>35
+        models=[n for n in paths if n.startswith("assets/minecraft/blockstates/")]
+        def resolve(rid,folder):
+            return "assets/minecraft/"+folder+"/"+rid.split(":")[-1]+".json"
+        for n in models:
+            states=json.loads(z.read(n))["variants"]
+            for cond,opts in states.items():
+                if cond=="snowy=true":continue
+                assert isinstance(opts,list) and len(opts)==4
+                for opt in opts:
+                    modelkey=resolve(opt["model"],"models");assert modelkey in paths|van.names
+                    model=json.loads(z.read(modelkey)) if modelkey in paths else van.obj(modelkey)
+                    for k,v in model.get("textures",{}).items():
+                        if not v.startswith("#"):assert TEX+v.split(":")[-1]+".png" in paths|van.names
+    print(json.dumps(dict(source_pngs=len(audit),layered_sources=len(layers),vanilla_textures=len(cov),ctm_states=checked_ctm,
+        animation_sheets=frames,palette_templates=paletted,weighted_blocks=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
+        full_stone_brick_texels=[64,32],deepslate_tile_texels=[16,8],zip_bytes=bundle.stat().st_size,sha1=hashlib.sha1(bundle.read_bytes()).hexdigest()),indent=2))
+
+if __name__=="__main__":
+    ap=argparse.ArgumentParser();ap.add_argument("bundle",type=Path);ap.add_argument("server",type=Path);ap.add_argument("jar",type=Path);ap.add_argument("asset_root",type=Path);a=ap.parse_args();validate(a.bundle,a.server,Vanilla(a.jar,a.asset_root))

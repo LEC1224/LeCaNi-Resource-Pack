@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/dripstone_block",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/dripstone_block_2"
+  }
+}

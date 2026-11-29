@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cobbled_deepslate",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/cobbled_deepslate_2"
+  }
+}

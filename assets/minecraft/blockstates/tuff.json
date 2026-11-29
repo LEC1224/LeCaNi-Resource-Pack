@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/tuff"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/tuff_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/tuff_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/tuff_3"
+      }
+    ]
+  }
+}

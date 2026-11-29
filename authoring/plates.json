@@ -1,0 +1,138 @@
+{
+  "terrain": {
+    "geology": [
+      "stone",
+      "andesite",
+      "diorite",
+      "granite",
+      "deepslate",
+      "deepslate_top",
+      "tuff",
+      "calcite",
+      "dripstone_block"
+    ],
+    "ground": [
+      "grass",
+      "dirt",
+      "coarse_dirt",
+      "gravel",
+      "sand",
+      "red_sand",
+      "moss_block",
+      "pale_moss_block",
+      "mycelium_top"
+    ],
+    "masonry": [
+      "cobblestone",
+      "cobbled_deepslate",
+      "blackstone",
+      "sandstone",
+      "sandstone_top",
+      "red_sandstone",
+      "bricks",
+      "nether_bricks",
+      "prismarine_bricks"
+    ],
+    "planks": [
+      "spruce_planks",
+      "birch_planks",
+      "jungle_planks",
+      "acacia_planks",
+      "dark_oak_planks",
+      "mangrove_planks",
+      "cherry_planks",
+      "pale_oak_planks",
+      "bamboo_planks"
+    ],
+    "realm": [
+      "netherrack",
+      "soul_sand",
+      "soul_soil",
+      "crimson_nylium",
+      "warped_nylium",
+      "basalt_side",
+      "end_stone",
+      "obsidian",
+      "magma_block"
+    ],
+    "surfaces": [
+      "wool",
+      "concrete",
+      "concrete_powder",
+      "terracotta",
+      "mud",
+      "packed_mud",
+      "clay",
+      "snow",
+      "podzol_top"
+    ],
+    "bark": [
+      "spruce_log",
+      "birch_log",
+      "jungle_log",
+      "acacia_log",
+      "dark_oak_log",
+      "mangrove_log",
+      "cherry_log",
+      "pale_oak_log",
+      "basalt_top"
+    ],
+    "nature": [
+      "brown_mushroom_block",
+      "red_mushroom_block",
+      "mushroom_stem",
+      "ice",
+      "packed_ice",
+      "blue_ice",
+      "sculk",
+      "sponge",
+      "amethyst_block"
+    ],
+    "fiber": [
+      "oak_leaf",
+      "spruce_leaf",
+      "birch_leaf",
+      "jungle_leaf",
+      "acacia_leaf",
+      "dark_oak_leaf",
+      "mangrove_leaf",
+      "cherry_leaf",
+      "pale_oak_leaf"
+    ]
+  },
+  "items": {
+    "pantry": [
+      "firework_rocket",
+      "bowl",
+      "mushroom_stew",
+      "bread",
+      "cooked_beef",
+      "cooked_porkchop",
+      "cooked_chicken",
+      "emerald",
+      "apple"
+    ],
+    "diamond": [
+      "diamond_sword",
+      "diamond_pickaxe",
+      "diamond_axe",
+      "diamond_shovel",
+      "diamond_hoe",
+      "diamond_helmet",
+      "golden_helmet",
+      "iron_sword",
+      "iron_axe"
+    ],
+    "netherite": [
+      "netherite_sword",
+      "netherite_pickaxe",
+      "netherite_axe",
+      "netherite_shovel",
+      "netherite_hoe",
+      "iron_helmet",
+      "totem_of_undying",
+      "birch_door",
+      "oak_door"
+    ]
+  }
+}

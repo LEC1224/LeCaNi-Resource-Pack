@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/snow_block",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/snow_1"
+  }
+}

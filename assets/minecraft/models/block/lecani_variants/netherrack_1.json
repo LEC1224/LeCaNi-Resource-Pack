@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/netherrack",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/netherrack_1"
+  }
+}

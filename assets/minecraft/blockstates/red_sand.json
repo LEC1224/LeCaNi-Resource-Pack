@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/red_sand"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/red_sand_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/red_sand_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/red_sand_3"
+      }
+    ]
+  }
+}

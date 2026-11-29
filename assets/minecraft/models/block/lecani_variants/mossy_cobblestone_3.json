@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/mossy_cobblestone",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/mossy_cobblestone_3"
+  }
+}

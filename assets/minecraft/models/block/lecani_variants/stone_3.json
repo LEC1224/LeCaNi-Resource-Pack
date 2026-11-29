@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/stone",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/stone_3"
+  }
+}

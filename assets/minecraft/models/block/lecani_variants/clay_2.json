@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/clay",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/clay_2"
+  }
+}

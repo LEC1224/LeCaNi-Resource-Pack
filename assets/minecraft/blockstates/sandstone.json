@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/sandstone"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/sandstone_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/sandstone_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/sandstone_3"
+      }
+    ]
+  }
+}

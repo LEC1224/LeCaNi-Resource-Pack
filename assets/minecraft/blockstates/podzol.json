@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "snowy=false": [
+      {
+        "model": "minecraft:block/podzol"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/podzol_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/podzol_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/podzol_3"
+      }
+    ],
+    "snowy=true": {
+      "model": "minecraft:block/grass_block_snow"
+    }
+  }
+}

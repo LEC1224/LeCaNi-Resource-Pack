@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/moss_block"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/moss_block_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/moss_block_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/moss_block_3"
+      }
+    ]
+  }
+}

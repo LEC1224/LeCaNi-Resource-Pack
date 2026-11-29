@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/gravel",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/gravel_3"
+  }
+}

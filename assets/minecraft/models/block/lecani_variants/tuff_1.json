@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/tuff",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/tuff_1"
+  }
+}

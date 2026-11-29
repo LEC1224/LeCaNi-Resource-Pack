@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/mycelium",
+  "textures": {
+    "bottom": "minecraft:block/lecani_variants/dirt_2",
+    "top": "minecraft:block/lecani_variants/mycelium_top_2"
+  }
+}

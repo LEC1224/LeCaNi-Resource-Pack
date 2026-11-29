@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/andesite",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/andesite_2"
+  }
+}

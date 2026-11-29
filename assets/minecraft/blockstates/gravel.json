@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/gravel"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/gravel_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/gravel_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/gravel_3"
+      }
+    ]
+  }
+}

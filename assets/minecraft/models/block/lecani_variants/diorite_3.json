@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/diorite",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/diorite_3"
+  }
+}

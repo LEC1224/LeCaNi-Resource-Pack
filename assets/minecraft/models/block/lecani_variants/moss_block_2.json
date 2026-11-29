@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/moss_block",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/moss_block_2"
+  }
+}

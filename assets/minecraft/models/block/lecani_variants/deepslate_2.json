@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/deepslate",
+  "textures": {
+    "end": "minecraft:block/lecani_variants/deepslate_top_2",
+    "side": "minecraft:block/lecani_variants/deepslate_2"
+  }
+}

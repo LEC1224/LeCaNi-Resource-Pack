@@ -1,0 +1,5 @@
+# Keep runtime text byte-identical to the downloadable ZIP on checkout.
+pack.mcmeta text eol=crlf
+assets/**/*.mcmeta text eol=crlf
+assets/**/*.json text eol=crlf
+assets/**/*.properties text eol=crlf

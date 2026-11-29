@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/packed_mud",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/packed_mud_1"
+  }
+}

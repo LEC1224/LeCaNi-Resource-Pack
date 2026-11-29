@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/andesite"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/andesite_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/andesite_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/andesite_3"
+      }
+    ]
+  }
+}

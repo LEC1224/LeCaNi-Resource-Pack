@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/mud"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/mud_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/mud_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/mud_3"
+      }
+    ]
+  }
+}

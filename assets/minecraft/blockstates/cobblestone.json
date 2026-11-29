@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/cobblestone"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/cobblestone_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/cobblestone_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/cobblestone_3"
+      }
+    ]
+  }
+}

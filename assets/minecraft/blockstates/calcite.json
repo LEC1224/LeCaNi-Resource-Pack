@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/calcite"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/calcite_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/calcite_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/calcite_3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "snowy=false": [
+      {
+        "model": "minecraft:block/mycelium"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/mycelium_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/mycelium_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/mycelium_3"
+      }
+    ],
+    "snowy=true": {
+      "model": "minecraft:block/grass_block_snow"
+    }
+  }
+}

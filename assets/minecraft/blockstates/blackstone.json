@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/blackstone"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/blackstone_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/blackstone_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/blackstone_3"
+      }
+    ]
+  }
+}

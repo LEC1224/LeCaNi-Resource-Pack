@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/dirt",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/dirt_3"
+  }
+}

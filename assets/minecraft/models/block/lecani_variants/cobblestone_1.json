@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cobblestone",
+  "textures": {
+    "all": "minecraft:block/lecani_variants/cobblestone_1"
+  }
+}

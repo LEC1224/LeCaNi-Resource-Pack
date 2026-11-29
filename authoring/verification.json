@@ -1,0 +1,21 @@
+{
+  "source_pngs": 1030,
+  "layered_sources": 9,
+  "vanilla_textures": 3517,
+  "ctm_states": 846,
+  "animation_sheets": 62,
+  "palette_templates": 40,
+  "weighted_blocks": 35,
+  "ordered_natural_edge_pairs": 1216,
+  "max_edge_channel_delta": 0,
+  "full_stone_brick_texels": [
+    64,
+    32
+  ],
+  "deepslate_tile_texels": [
+    16,
+    8
+  ],
+  "zip_bytes": 44511742,
+  "sha1": "40e5934797b19f8c28ab1c51ec15e857cc2fb569"
+}

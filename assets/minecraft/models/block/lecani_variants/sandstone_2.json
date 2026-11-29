@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/sandstone",
+  "textures": {
+    "bottom": "minecraft:block/lecani_variants/sandstone_bottom_2",
+    "side": "minecraft:block/lecani_variants/sandstone_2",
+    "top": "minecraft:block/lecani_variants/sandstone_top_2"
+  }
+}
