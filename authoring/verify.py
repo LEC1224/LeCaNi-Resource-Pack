@@ -14,6 +14,7 @@ from PIL import Image
 
 from build import Vanilla
 from held_tools import HAND_VIEWS, TIERS, TOOLS, MODEL_DIR
+from masonry import STONE, SLATE
 from panes import PANES
 from server import TEX,CTM,PAINTINGS
 from sprites import animation_grid
@@ -128,7 +129,7 @@ def validate(bundle,source,van):
         paircount=0;worst=0
         for key,alts in groups.items():
             assert len({a.tobytes() for a in alts})==4,key
-            if key.endswith("stone_bricks"):continue
+            if key in STONE|SLATE:continue
             for a in alts:
                 for b in alts:
                     for right,left in [(a[:,-1,:],b[:,0,:]),(a[-1,:,:],b[0,:,:])]:
@@ -138,7 +139,7 @@ def validate(bundle,source,van):
             for prefix,host in [("","stone"),("deepslate_","deepslate")]:
                 a=tile(prefix+ore+"_ore");b=tile(host)
                 assert np.array_equal(a[[0,-1]],b[[0,-1]]) and np.array_equal(a[:,[0,-1]],b[:,[0,-1]]),ore
-        for face,rows,w in [("stone_bricks",2,64),("deepslate_tiles",8,16)]:
+        for face,rows,w in [("stone_bricks",2,64),("deepslate_bricks",2,64),("deepslate_tiles",8,16)]:
             a=tile(face)[:,:,:3].mean(2);h=64//rows
             for y in range(0,64,h):
                 assert a[y].mean()+5<a[y+2].mean(),(face,y)
@@ -147,6 +148,10 @@ def validate(bundle,source,van):
                 if face=="deepslate_tiles":
                     for x in range((-(y//h%2)*(w//2)-w//5)%w,64,w):
                         assert middle[x]<np.percentile(middle,30),(face,x)
+        for name in ("cobblestone","mossy_cobblestone"):
+            a=tile(name)[:,:,:3].mean(2)
+            for row in (0,20,43):
+                assert np.median(a.take(range(row-1,row+2),axis=0,mode="wrap").min(0)) < np.median(a[(row+8)%64])-8
         gray=tile("stone")[:,:,:3].astype(float).mean((0,1))
         sand=tile("sandstone")[:,:,:3].astype(float).mean((0,1))
         assert np.ptp(gray)<3 and sand[0]-sand[2]>35
@@ -177,7 +182,7 @@ def validate(bundle,source,van):
             assert 10<np.count_nonzero(a[:,:,3])<64 and a[:,:,3].max()>=128
     print(json.dumps(dict(source_pngs=len(audit),layered_sources=len(layers),vanilla_textures=len(cov),ctm_states=checked_ctm,
         animation_sheets=frames,held_tool_models=held,connected_pane_colors=len(PANES),palette_templates=paletted,custom_blockstates=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
-        full_stone_brick_texels=[64,32],deepslate_tile_texels=[16,8],zip_bytes=bundle.stat().st_size,sha1=hashlib.sha1(bundle.read_bytes()).hexdigest()),indent=2))
+        full_stone_brick_texels=[64,32],deepslate_brick_texels=[64,32],cobblestone_courses=3,deepslate_tile_texels=[16,8],zip_bytes=bundle.stat().st_size,sha1=hashlib.sha1(bundle.read_bytes()).hexdigest()),indent=2))
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser();ap.add_argument("bundle",type=Path);ap.add_argument("server",type=Path);ap.add_argument("jar",type=Path);ap.add_argument("asset_root",type=Path);a=ap.parse_args();validate(a.bundle,a.server,Vanilla(a.jar,a.asset_root))

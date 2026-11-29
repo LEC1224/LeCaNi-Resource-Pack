@@ -173,19 +173,17 @@ class Materials:
         if k not in self.cache:self.cache[k]=self.make(k)
         return self.cache[k]
     def make(self,k):
+        from masonry import MASONRY, dressed
+        if k in MASONRY:return dressed(k,0,self)
         if k=="blackstone_top":
             top=surface("blackstone").transpose(1,0,2)
             return rgba(match_color(top,self.tone(k),.70))
-        if k in ("stone_bricks","cracked_stone_bricks","mossy_stone_bricks"):
-            from details import ashlar
-            return ashlar(k,0,self)
         if k in DIRECT:
             a=surface(k,k not in STRUCTURED)
             strengths={"stone":.72,"deepslate":.78,"deepslate_top":.78,"cobblestone":.68,"sandstone":.42,"sandstone_top":.46,"gravel":.45}
             a=match_color(a,self.tone(k),strengths.get(k,.33))
             if k=="stone":a=neutral(a,float(np.mean(self.tone(k))),1.07)
             if k=="dirt":a=a*.78+match_color(surface("hearth_dirt"),self.tone(k),.55)*.22
-            if k=="cobblestone":a=neutral(a,float(np.mean(self.tone(k)))+4,.88)
             if k in ("deepslate","deepslate_top"):
                 a=(a-a.mean((0,1)))*.79+a.mean((0,1))
             return rgba(a)
@@ -194,9 +192,8 @@ class Materials:
             if k=="grass_block_top":return rgba(top)
             if k=="grass_block_snow":return turf_sides(rgb(self.tile("dirt")),top,True)
             return turf_sides(rgb(self.tile("dirt")),top)[int(k.endswith("overlay"))]
-        if k in ("mossy_cobblestone","stone_bricks","cracked_stone_bricks","mossy_stone_bricks","deepslate_tiles","cracked_deepslate_tiles","deepslate_bricks","cracked_deepslate_bricks","tuff_bricks","polished_blackstone_bricks","cracked_polished_blackstone_bricks","mud_bricks","end_stone_bricks"):
-            if k=="mossy_cobblestone":return rgba(close_edges(moss_on(rgb(self.tile("cobblestone")),k,1.5)))
-            family,w,h=("stone",64,32) if "stone_bricks" in k and "blackstone" not in k and "end_" not in k else ("deepslate",16,8) if "tiles" in k else ("deepslate",32,16) if "deepslate" in k else ("blackstone",32,16) if "blackstone" in k else ("packed_mud",32,16) if k=="mud_bricks" else ("end_stone",32,16) if k=="end_stone_bricks" else ("tuff",32,16)
+        if k in ("deepslate_tiles","cracked_deepslate_tiles","tuff_bricks","polished_blackstone_bricks","cracked_polished_blackstone_bricks","mud_bricks","end_stone_bricks"):
+            family,w,h=("deepslate",16,8) if "tiles" in k else ("blackstone",32,16) if "blackstone" in k else ("packed_mud",32,16) if k=="mud_bricks" else ("end_stone",32,16) if k=="end_stone_bricks" else ("tuff",32,16)
             stone=match_color(rgb(self.tile(family)),self.tone(k),.55)
             a=big_bond(stone,w,h)
             if k.startswith("cracked"):a=split_stones(a,k)

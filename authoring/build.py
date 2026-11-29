@@ -13,7 +13,8 @@ import numpy as np
 from PIL import Image
 
 from audit import audit,layered_sources
-from details import ashlar,workshop,standard_tool
+from details import workshop,standard_tool
+from masonry import MASONRY, dressed
 from held_tools import write_tools
 from panes import write_panes
 from materials import Materials,NATURAL_VARIANTS,variants,rgb,rgba,byte,lum,X,Y,close_edges,match_color,surface
@@ -140,8 +141,7 @@ def resource_path(rid,kind):
 
 def variation_models(van,out,mat):
     saved=set(); mapping={}
-    bonds={"stone_bricks","cracked_stone_bricks","mossy_stone_bricks"}
-    for key in sorted(NATURAL_VARIANTS|bonds):
+    for key in sorted(NATURAL_VARIANTS|MASONRY):
         statepath="assets/minecraft/blockstates/"+key+".json";state=van.obj(statepath)
         for cond,options in state["variants"].items():
             if cond=="snowy=true":continue
@@ -165,7 +165,7 @@ def variation_models(van,out,mat):
                             a=original.convert("RGBA")
                             arr=np.array(a,dtype=np.float32)
                             if arr[:,:,3].min()!=255:continue
-                            img=ashlar(key,i,mat) if key in bonds else rgba(variants(arr[:,:,:3],old,i))
+                            img=dressed(key,i,mat) if key in MASONRY else rgba(variants(arr[:,:,:3],old,i))
                             save(img,out/("assets/minecraft/textures/"+dest+".png"));saved.add(dest)
                 name="minecraft:block/lecani_variants/"+short+"_"+str(i)
                 write_json(out/resource_path(name,"models"),{"parent":model,"textures":tex})

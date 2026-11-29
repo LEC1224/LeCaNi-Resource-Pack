@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/deepslate_bricks"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/deepslate_bricks_1"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/deepslate_bricks_2"
+      },
+      {
+        "model": "minecraft:block/lecani_variants/deepslate_bricks_3"
+      }
+    ]
+  }
+}
