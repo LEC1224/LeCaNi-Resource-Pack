@@ -29,7 +29,9 @@ def audit(source,van,out,routes):
             dest,sig=routes[rel];counter=TEX+"block/"+glass_name(f.parent.name)+".png"
             kind="CTM state versus corresponding vanilla glass"
             note="Neighbour-specific outer edges and corner returns. Mask "+sig+" (top, bottom, left, right, TL, TR, BL, BR)."
-            treatment="Rebuilt as a 64px clear-glass silhouette from directional connectivity."
+            treatment="Rebuilt from the CTM neighbor layout. Corners return only at a missing diagonal between two joined sides."
+            if f.stem=="26":
+                treatment="Fully surrounded glass uses the interior tint across the full tile. Occasional pane glints are selected independently."
         elif rel.startswith(CTM):
             mat=glass_name(f.parent.name);counter=TEX+"block/"+mat+".png"
             kind="CTM helper versus material";dest=""

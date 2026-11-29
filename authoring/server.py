@@ -17,11 +17,22 @@ CTM="assets/minecraft/optifine/ctm/glass/"
 GLASS_NAMES={"aregular":"glass","ztinted":"tinted_glass","lightblue":"light_blue_stained_glass","silver":"light_gray_stained_glass"}
 def glass_name(folder):return GLASS_NAMES.get(folder,folder+"_stained_glass")
 
-def glass(im):
+# The eight connection bits, by standard 47-tile CTM index. Clockwise from west:
+# W, SW, S, SE, E, NE, N, NW. Diagonals matter when both adjacent sides connect.
+CTM_NEIGHBORS=(0,16,17,1,20,5,84,21,117,93,215,245,4,28,31,7,80,65,81,69,213,87,
+               95,125,68,124,255,199,92,23,116,29,247,253,119,221,64,112,241,193,113,
+               197,209,71,223,127,85)
+
+def glass(im,neighbors=None):
     a=np.asarray(im.convert("RGBA"),np.int16)
     center=a[8,8];clear=center[3]==0
     coords=[(0,8),(15,8),(8,0),(8,15),(0,0),(0,15),(15,0),(15,15)]
-    edges=[bool(abs(int(a[y,x,3]-center[3]))>12 or (a[y,x,3]>0 and np.max(np.abs(a[y,x,:3]-center[:3]))>16)) for y,x in coords]
+    observed=[bool(abs(int(a[y,x,3]-center[3]))>12 or (a[y,x,3]>0 and np.max(np.abs(a[y,x,:3]-center[:3]))>16)) for y,x in coords]
+    edges=observed
+    if neighbors is not None:
+        edges=[not (neighbors&bit) for bit in (64,4,1,16)]
+        for side_a,side_b,diagonal in ((64,1,128),(64,16,32),(4,1,2),(4,16,8)):
+            edges.append(bool(neighbors&side_a and neighbors&side_b and not neighbors&diagonal))
     masks=[Y<2,Y>61,X<2,X>61,(X<3)&(Y<3),(X>60)&(Y<3),(X<3)&(Y>60),(X>60)&(Y>60)]
     rim=np.zeros((64,64),bool)
     for yes,mask in zip(edges,masks):
@@ -33,7 +44,7 @@ def glass(im):
     out[:,:,:3]=np.where(rim[:,:,None],byte(edgecolor+highlight[:,:,None]),out[:,:,:3])
     out[:,:,3]=np.where(rim,215 if clear else max(int(center[3])+50,170),out[:,:,3])
     out[out[:,:,3]==0]=0
-    return Image.fromarray(out),''.join('1' if e else '0' for e in edges)
+    return Image.fromarray(out),''.join('1' if e else '0' for e in observed)
 
 def print_painting(im,ref):
     # Keep road labels, route geometry, cutout signage and letterforms exactly recoverable.
@@ -109,7 +120,7 @@ def write_ctm(source,out):
         block=glass_name(folder.name)
         dest=out/CTM/folder.name;dest.mkdir(parents=True,exist_ok=True)
         for i in range(47):
-            src=folder/(str(i)+".png");im,signature=glass(Image.open(src))
+            src=folder/(str(i)+".png");im,signature=glass(Image.open(src),CTM_NEIGHBORS[i])
             destname=dest/(str(i)+".png");im.save(destname)
             emitted[src.relative_to(source).as_posix()]=(destname.relative_to(out).as_posix(),signature)
         for target in [block]+([] if block=="tinted_glass" else [block+"_pane"]):

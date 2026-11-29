@@ -19,7 +19,7 @@ from panes import PANES
 from materials import WOODS
 from timber import WEIGHTS, hearthland_oak
 from joinery import SPECIES
-from server import TEX,CTM,PAINTINGS
+from server import TEX,CTM,PAINTINGS,CTM_NEIGHBORS
 from sprites import animation_grid
 
 def verify_held(z, van):
@@ -131,7 +131,15 @@ def validate(bundle,source,van):
             def sig(a):
                 end=len(a)-1;mid=len(a)//2;c=a[mid,mid,:].astype(int)
                 return [abs(int(a[y,x,3])-c[3])>12 or (a[y,x,3]>0 and np.max(abs(a[y,x,:3].astype(int)-c[:3]))>16) for y,x in ((0,mid),(end,mid),(mid,0),(mid,end),(0,0),(0,end),(end,0),(end,end))]
-            assert sig(src)==sig(dest),(r["source"],sig(src),sig(dest))
+            mask=CTM_NEIGHBORS[int(Path(r["source"]).stem)]
+            sides=[not(mask&bit) for bit in (64,4,1,16)]
+            corners=[sides[v] or sides[h] or not(mask&diag) for v,h,diag in ((0,2,128),(0,3,32),(1,2,2),(1,3,8))]
+            assert sig(dest)==sides+corners,r["source"]
+            for y,x,v,h,diag in ((2,2,0,2,128),(2,61,0,3,32),(61,2,1,2,2),(61,61,1,3,8)):
+                dot=not np.array_equal(dest[y,x],dest[32,32])
+                assert dot==(not sides[v] and not sides[h] and not(mask&diag)),r["source"]
+            if mask==255:
+                assert np.all(dest==dest[32,32]),r["source"]
             assert src[8,8,3]==dest[32,32,3];checked_ctm+=1
         assert checked_ctm==846
         groups={}
