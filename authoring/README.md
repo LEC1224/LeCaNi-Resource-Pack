@@ -15,4 +15,6 @@ py -3.8 authoring/verify.py $zip $serverPack $jar $assets
 
 The resource pack format is 75.0. The verifier opens the installable ZIP, checks every source PNG and archive entry, checks animation layouts and palette integrity, resolves variant models, examines every connected-glass state and compares both directions of every ordered natural texture pairing. It also checks that the road maps and custom paintings are pixel-recoverable and that ordinary stone, full-size bricks and deepslate tiles meet their material constraints.
 
-The terrain and inventory studies were made with the built-in image generator. The [initial directions](art-direction.md) and [finishing studies](finishing-studies.md) document the artwork. The extraction helpers can be used with replacement artwork when revising the master tiles.
+The terrain and inventory studies were made with the built-in image generator. The [initial directions](art-direction.md), [finishing studies](finishing-studies.md) and [revision art prompts](revision-studies.md) document the artwork. The native swatches, including the first draft’s approved oak, are in the master library.
+
+Revision checks also cover hand-only item-model routing, 64px tool silhouettes and depth bands, weighted plank choices, window and trapdoor geometry, glass sprite bindings, and residual four-texel grid lines on common construction blocks.

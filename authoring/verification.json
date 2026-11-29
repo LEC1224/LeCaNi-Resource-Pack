@@ -4,18 +4,28 @@
   "vanilla_textures": 3517,
   "ctm_states": 846,
   "animation_sheets": 62,
+  "held_tool_models": 35,
+  "connected_pane_colors": 17,
+  "door_and_trapdoor_sets": 17,
+  "plank_variants_per_species": 8,
+  "secondary_block_faces_repainted": 694,
   "palette_templates": 40,
-  "weighted_blocks": 35,
+  "custom_blockstates": 200,
   "ordered_natural_edge_pairs": 1216,
   "max_edge_channel_delta": 0,
   "full_stone_brick_texels": [
     64,
     32
   ],
+  "deepslate_brick_texels": [
+    64,
+    32
+  ],
+  "cobblestone_courses": 3,
   "deepslate_tile_texels": [
     16,
     8
   ],
-  "zip_bytes": 44511742,
-  "sha1": "40e5934797b19f8c28ab1c51ec15e857cc2fb569"
+  "zip_bytes": 46913135,
+  "sha1": "393db75730e2ee8aeace05bbda92272b23b6dfc9"
 }
