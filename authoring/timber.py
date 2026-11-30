@@ -9,6 +9,7 @@ from materials import HERE, WOODS, X, Y, byte, lum, rgb, rgba, seed
 
 
 WEIGHTS = (8,7,7,6,6,5,2,1)
+OAK_WEIGHTS = (12,11,11,10,9,9,1,1)
 WOOD_SHAPES = ("planks","slab","stairs","fence","fence_gate","pressure_plate","button")
 MODEL_DIR = "assets/minecraft/models/block/lecani_timber/"
 TEXTURE_DIR = "assets/minecraft/textures/block/"
@@ -34,40 +35,60 @@ def board_tone(mat, wood):
 def hearthland_oak(index, with_twigs=True):
     original=rgb(Image.open(HERE/"masters/joinery/hearthland-oak.png"))
     open_grain=rgb(Image.open(HERE/"masters/joinery/open-oak.png"))
-    rng=np.random.RandomState(seed("hearthland-open-grain-"+str(index)))
+    rng=np.random.RandomState(seed("hearthland-continuous-grain-"+str(index)))
     result=original.copy()
+    # Sample one continuous piece of wood for each course. The bounds omit the
+    # original butt joints and knot centers; counter-grain shoulders remain visible.
+    cuts=((original,0,15,63),(open_grain,16,2,94),(original,32,23,63),
+          (open_grain,48,3,88),(open_grain,0,5,91),(open_grain,16,3,94))
+    patterns=((0,1,2,3),(1,4,5,0),(2,1,3,5),(3,0,1,2),
+              (5,2,4,1),(0,3,5,4),(1,2,0,3),(4,5,3,2))
+    sweep=(-1,0,1,1,-1,0)
+    shared=original[:,39].copy()
     for row in range(4):
-        # Two open-grained courses from the approved artwork survive at native resolution.
-        # The other donors are newly painted continuations of that same cut of oak.
-        donor=(row+index)%4
         target=original[row*16:row*16+14]
-        if donor<2:
-            band=original[32*donor:32*donor+14].copy()
-        else:
-            j=(row+index*3)%4
-            strip=open_grain[16*j:16*j+16]
-            band=rgb(Image.fromarray(byte(strip)).resize((72,14),Image.Resampling.LANCZOS))
-        if (index+row)%3==1:band=band[:,::-1]
-        x0=rng.randint(0,band.shape[1])
-        band=band[:,(np.arange(64)+x0)%band.shape[1]]
+        cut=patterns[index][row]
+        sheet,y0,left,right=cuts[cut]
         average=target.mean((0,1))
-        contrast=np.clip(target.std((0,1))/np.maximum(1,band.std((0,1))),.6,1.7)
-        result[row*16:row*16+14]=(band-band.mean((0,1)))*contrast+average
-        # Keep the original dark seam and lit lip. Occasional end grain breaks a board.
+        profile=shared[row*16:row*16+14]
+        # Use a native, figured grain cross-section at the boundary. Choose crop
+        # endpoints with similar annual-ring heights; a full-wall average flattens
+        # the grain and produces a visible stripe down every block boundary.
+        candidates=[]
+        for _ in range(16):
+            length=int(rng.uniform(.69,1.)*(right-left))
+            x0=rng.randint(left,right-length+1)
+            strip=sheet[y0:y0+14,x0:x0+length]
+            # Neighboring open cathedral shoulders run in the same direction
+            # on each course, instead of meeting nose to nose to form a false knot.
+            if sweep[cut] and sweep[cut]!=(-1 if row%2==0 else 1):
+                strip=strip[:,::-1]
+            contrast=np.clip(target.std((0,1))/np.maximum(1,strip.std((0,1))),.6,1.7)
+            strip=(strip-strip.mean((0,1)))*contrast+average
+            score=np.mean(abs(strip[:,0]-profile))+np.mean(abs(strip[:,-1]-profile))
+            candidates.append((score,strip))
+        strip=min(candidates,key=lambda c:c[0])[1]
+        band=rgb(Image.fromarray(byte(strip)).resize((64,14),Image.Resampling.LANCZOS))
+        result[row*16:row*16+14]=band
+        # The dark seam and lit lip are also continuous strips of the old oak.
         for y in (row*16+14,row*16+15):
-            result[y]=np.roll(original[y],x0,axis=0)
-        if (index+row)%3==1:
+            result[y]=original[y] if (row+index)%2 else original[y,::-1]
+        if index%2==0 and row==(index//2+1)%4:
             seam=rng.randint(10,54)
             result[row*16+1:row*16+14,seam]*=.73
             result[row*16+1:row*16+14,seam+1]+=5
-    boundary=np.minimum(X,63-X)
-    alpha=np.clip(boundary/3,0,1)[:,:,None]
-    shared=.65*original.mean(1)+.35*(original[:,3]+original[:,-4])/2
-    result=shared[:,None,:]*(1-alpha)+result*alpha
+    # Add smooth local corrections to the relief so grain contrast survives up
+    # to both ends of a board. Neighboring random picks have identical edge texels.
+    left=(1-np.minimum(X/8.,1))**2
+    right=(1-np.minimum((63-X)/8.,1))**2
+    result+=(shared-result[:,0])[:,None,:]*left[:,:,None]+(shared-result[:,-1])[:,None,:]*right[:,:,None]
     if with_twigs and index in (6,7):
         cx,cy=(19,23) if index==6 else (47,55)
-        kernel=np.array([[0,.2,.5,.2,0],[.25,.70,1.,.75,.15],[0,.18,.4,.20,0]])
-        result[cy-1:cy+2,cx-2:cx+3]-=kernel[:,:,None]*np.array([46,36,24])
+        # A tiny transverse pin knot interrupts one grain line on a rare board.
+        kernel=np.array([[0,.34,0],[.55,1.,.35],[0,.22,0]])
+        if index == 7:
+            kernel = kernel.T
+        result[cy-1:cy+2,cx-1:cx+2]-=kernel[:,:,None]*np.array([36,28,18])
     return rgba(result)
 
 
@@ -153,9 +174,10 @@ def write_timber(out, van, mat, write_json, save):
     surface_info = {}
     for wood in WOODS:
         texture = wood+"_planks"
-        surface_info[texture] = (wood,WEIGHTS)
+        weights = OAK_WEIGHTS if wood == "oak" else WEIGHTS
+        surface_info[texture] = (wood,weights)
         for shape in WOOD_SHAPES:
-            shapes[wood+"_"+shape] = (texture,WEIGHTS)
+            shapes[wood+"_"+shape] = (texture,weights)
         for stripped in ("","stripped_"):
             stem = wood in ("warped","crimson")
             side = stripped+wood+("_stem" if stem else "_log")

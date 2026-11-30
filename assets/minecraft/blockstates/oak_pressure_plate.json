@@ -3,31 +3,31 @@
     "powered=false": [
       {
         "model": "minecraft:block/oak_pressure_plate",
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_1",
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_2",
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_3",
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_4",
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_5",
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_6",
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_7",
@@ -37,31 +37,31 @@
     "powered=true": [
       {
         "model": "minecraft:block/oak_pressure_plate_down",
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_down_1",
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_down_2",
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_down_3",
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_down_4",
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_down_5",
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_down_6",
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_pressure_plate_down_7",

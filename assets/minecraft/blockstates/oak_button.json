@@ -5,43 +5,43 @@
         "model": "minecraft:block/oak_button",
         "x": 180,
         "y": 270,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "x": 180,
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "x": 180,
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "x": 180,
         "y": 270,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "x": 180,
         "y": 270,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "x": 180,
         "y": 270,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "x": 180,
         "y": 270,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -55,43 +55,43 @@
         "model": "minecraft:block/oak_button_pressed",
         "x": 180,
         "y": 270,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "x": 180,
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "x": 180,
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "x": 180,
         "y": 270,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "x": 180,
         "y": 270,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "x": 180,
         "y": 270,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "x": 180,
         "y": 270,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -105,43 +105,43 @@
         "model": "minecraft:block/oak_button",
         "x": 180,
         "y": 180,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "x": 180,
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "x": 180,
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "x": 180,
         "y": 180,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "x": 180,
         "y": 180,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "x": 180,
         "y": 180,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "x": 180,
         "y": 180,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -155,43 +155,43 @@
         "model": "minecraft:block/oak_button_pressed",
         "x": 180,
         "y": 180,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "x": 180,
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "x": 180,
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "x": 180,
         "y": 180,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "x": 180,
         "y": 180,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "x": 180,
         "y": 180,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "x": 180,
         "y": 180,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -204,37 +204,37 @@
       {
         "model": "minecraft:block/oak_button",
         "x": 180,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "x": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "x": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "x": 180,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "x": 180,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "x": 180,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "x": 180,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -246,37 +246,37 @@
       {
         "model": "minecraft:block/oak_button_pressed",
         "x": 180,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "x": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "x": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "x": 180,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "x": 180,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "x": 180,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "x": 180,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -289,43 +289,43 @@
         "model": "minecraft:block/oak_button",
         "x": 180,
         "y": 90,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "x": 180,
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "x": 180,
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "x": 180,
         "y": 90,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "x": 180,
         "y": 90,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "x": 180,
         "y": 90,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "x": 180,
         "y": 90,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -339,43 +339,43 @@
         "model": "minecraft:block/oak_button_pressed",
         "x": 180,
         "y": 90,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "x": 180,
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "x": 180,
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "x": 180,
         "y": 90,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "x": 180,
         "y": 90,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "x": 180,
         "y": 90,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "x": 180,
         "y": 90,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -388,37 +388,37 @@
       {
         "model": "minecraft:block/oak_button",
         "y": 90,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "y": 90,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "y": 90,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "y": 90,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "y": 90,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -430,37 +430,37 @@
       {
         "model": "minecraft:block/oak_button_pressed",
         "y": 90,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "y": 90,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "y": 90,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "y": 90,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "y": 90,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -471,31 +471,31 @@
     "face=floor,facing=north,powered=false": [
       {
         "model": "minecraft:block/oak_button",
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -505,31 +505,31 @@
     "face=floor,facing=north,powered=true": [
       {
         "model": "minecraft:block/oak_button_pressed",
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -540,37 +540,37 @@
       {
         "model": "minecraft:block/oak_button",
         "y": 180,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "y": 180,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "y": 180,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "y": 180,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "y": 180,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -582,37 +582,37 @@
       {
         "model": "minecraft:block/oak_button_pressed",
         "y": 180,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "y": 180,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "y": 180,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "y": 180,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "y": 180,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -624,37 +624,37 @@
       {
         "model": "minecraft:block/oak_button",
         "y": 270,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "y": 270,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "y": 270,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "y": 270,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "y": 270,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -666,37 +666,37 @@
       {
         "model": "minecraft:block/oak_button_pressed",
         "y": 270,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "y": 270,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "y": 270,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "y": 270,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "y": 270,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -710,49 +710,49 @@
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -768,49 +768,49 @@
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "uvlock": true,
         "x": 90,
         "y": 90,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -825,43 +825,43 @@
         "model": "minecraft:block/oak_button",
         "uvlock": true,
         "x": 90,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "uvlock": true,
         "x": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "uvlock": true,
         "x": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "uvlock": true,
         "x": 90,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "uvlock": true,
         "x": 90,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "uvlock": true,
         "x": 90,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "uvlock": true,
         "x": 90,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -875,43 +875,43 @@
         "model": "minecraft:block/oak_button_pressed",
         "uvlock": true,
         "x": 90,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "uvlock": true,
         "x": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "uvlock": true,
         "x": 90,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "uvlock": true,
         "x": 90,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "uvlock": true,
         "x": 90,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "uvlock": true,
         "x": 90,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "uvlock": true,
         "x": 90,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -926,49 +926,49 @@
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -984,49 +984,49 @@
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "uvlock": true,
         "x": 90,
         "y": 180,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",
@@ -1042,49 +1042,49 @@
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_1",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_2",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_3",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_4",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_5",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_6",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_7",
@@ -1100,49 +1100,49 @@
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 8
+        "weight": 12
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_1",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_2",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 7
+        "weight": 11
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_3",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 6
+        "weight": 10
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_4",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 6
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_5",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 5
+        "weight": 9
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_6",
         "uvlock": true,
         "x": 90,
         "y": 270,
-        "weight": 2
+        "weight": 1
       },
       {
         "model": "minecraft:block/lecani_timber/oak_button_pressed_7",

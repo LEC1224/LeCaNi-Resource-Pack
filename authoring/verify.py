@@ -17,7 +17,7 @@ from held_tools import HAND_VIEWS, TIERS, TOOLS, MODEL_DIR
 from masonry import STONE, SLATE
 from panes import PANES
 from materials import WOODS
-from timber import WEIGHTS, hearthland_oak
+from timber import OAK_WEIGHTS, WEIGHTS, hearthland_oak
 from r3_special import verify_special
 from joinery import SPECIES
 from server import TEX,CTM,PAINTINGS,CTM_NEIGHBORS
@@ -217,7 +217,7 @@ def validate(bundle,source,van):
         for wood in WOODS:
             name=wood+"_planks"
             variants=json.loads(z.read("assets/minecraft/blockstates/"+name+".json"))["variants"][""]
-            assert [v["weight"] for v in variants]==list(WEIGHTS)
+            assert [v["weight"] for v in variants]==list(OAK_WEIGHTS if wood=="oak" else WEIGHTS)
             boards=[tile(name)]+[tile("lecani_timber/"+name+"_"+str(i)) for i in range(1,len(WEIGHTS))]
             assert len({b.tobytes() for b in boards})==len(boards)
             for b in boards:
@@ -227,9 +227,9 @@ def validate(bundle,source,van):
                 for i,b in enumerate(boards):
                     quiet=np.asarray(hearthland_oak(i,False))
                     change=np.any(b!=quiet,axis=2)
-                    assert change.sum()==(11 if i in (6,7) else 0)
+                    assert change.sum()==(5 if i in (6,7) else 0)
                     assert np.max(abs(b[:,:,:3].mean((0,1))-reference))<1
-                assert sum(WEIGHTS[6:])/sum(WEIGHTS)==1/14
+                assert sum(OAK_WEIGHTS[6:])/sum(OAK_WEIGHTS)==1/32
         for name in ("oak_stairs","oak_slab","oak_fence","oak_fence_gate","oak_log","deepslate_brick_wall"):
             p="assets/minecraft/blockstates/"+name+".json"
             old=van.obj(p);new=json.loads(z.read(p))
