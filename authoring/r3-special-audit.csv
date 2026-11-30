@@ -1,0 +1,211 @@
+resource,decision,treatment
+assets/minecraft/textures/entity/banner/base.png,retained,dye mask
+assets/minecraft/textures/entity/banner/border.png,retained,dye mask
+assets/minecraft/textures/entity/banner/bricks.png,retained,dye mask
+assets/minecraft/textures/entity/banner/circle.png,retained,dye mask
+assets/minecraft/textures/entity/banner/creeper.png,retained,dye mask
+assets/minecraft/textures/entity/banner/cross.png,retained,dye mask
+assets/minecraft/textures/entity/banner/curly_border.png,retained,dye mask
+assets/minecraft/textures/entity/banner/diagonal_left.png,retained,dye mask
+assets/minecraft/textures/entity/banner/diagonal_right.png,retained,dye mask
+assets/minecraft/textures/entity/banner/diagonal_up_left.png,retained,dye mask
+assets/minecraft/textures/entity/banner/diagonal_up_right.png,retained,dye mask
+assets/minecraft/textures/entity/banner/flow.png,retained,dye mask
+assets/minecraft/textures/entity/banner/flower.png,retained,dye mask
+assets/minecraft/textures/entity/banner/globe.png,retained,dye mask
+assets/minecraft/textures/entity/banner/gradient.png,retained,dye mask
+assets/minecraft/textures/entity/banner/gradient_up.png,retained,dye mask
+assets/minecraft/textures/entity/banner/guster.png,retained,dye mask
+assets/minecraft/textures/entity/banner/half_horizontal.png,retained,dye mask
+assets/minecraft/textures/entity/banner/half_horizontal_bottom.png,retained,dye mask
+assets/minecraft/textures/entity/banner/half_vertical.png,retained,dye mask
+assets/minecraft/textures/entity/banner/half_vertical_right.png,retained,dye mask
+assets/minecraft/textures/entity/banner/mojang.png,retained,dye mask
+assets/minecraft/textures/entity/banner/piglin.png,retained,dye mask
+assets/minecraft/textures/entity/banner/rhombus.png,retained,dye mask
+assets/minecraft/textures/entity/banner/skull.png,retained,dye mask
+assets/minecraft/textures/entity/banner/small_stripes.png,retained,dye mask
+assets/minecraft/textures/entity/banner/square_bottom_left.png,retained,dye mask
+assets/minecraft/textures/entity/banner/square_bottom_right.png,retained,dye mask
+assets/minecraft/textures/entity/banner/square_top_left.png,retained,dye mask
+assets/minecraft/textures/entity/banner/square_top_right.png,retained,dye mask
+assets/minecraft/textures/entity/banner/straight_cross.png,retained,dye mask
+assets/minecraft/textures/entity/banner/stripe_bottom.png,retained,dye mask
+assets/minecraft/textures/entity/banner/stripe_center.png,retained,dye mask
+assets/minecraft/textures/entity/banner/stripe_downleft.png,retained,dye mask
+assets/minecraft/textures/entity/banner/stripe_downright.png,retained,dye mask
+assets/minecraft/textures/entity/banner/stripe_left.png,retained,dye mask
+assets/minecraft/textures/entity/banner/stripe_middle.png,retained,dye mask
+assets/minecraft/textures/entity/banner/stripe_right.png,retained,dye mask
+assets/minecraft/textures/entity/banner/stripe_top.png,retained,dye mask
+assets/minecraft/textures/entity/banner/triangle_bottom.png,retained,dye mask
+assets/minecraft/textures/entity/banner/triangle_top.png,retained,dye mask
+assets/minecraft/textures/entity/banner/triangles_bottom.png,retained,dye mask
+assets/minecraft/textures/entity/banner/triangles_top.png,retained,dye mask
+assets/minecraft/textures/entity/banner_base.png,painted,material surface on native held or patterned geometry
+assets/minecraft/textures/entity/bed/black.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/blue.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/brown.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/cyan.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/gray.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/green.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/light_blue.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/light_gray.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/lime.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/magenta.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/orange.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/pink.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/purple.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/red.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/white.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bed/yellow.png,painted,"dyed woven coverlet, stitched pillow and bedstead"
+assets/minecraft/textures/entity/bell/bell_body.png,painted,hand-worked casting on original sculpted UVs
+assets/minecraft/textures/entity/chest/christmas.png,painted,seasonal wrapping or ender mineral inlay
+assets/minecraft/textures/entity/chest/christmas_left.png,painted,seasonal wrapping or ender mineral inlay
+assets/minecraft/textures/entity/chest/christmas_right.png,painted,seasonal wrapping or ender mineral inlay
+assets/minecraft/textures/entity/chest/copper.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_exposed.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_exposed_left.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_exposed_right.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_left.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_oxidized.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_oxidized_left.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_oxidized_right.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_right.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_weathered.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_weathered_left.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/copper_weathered_right.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/ender.png,painted,seasonal wrapping or ender mineral inlay
+assets/minecraft/textures/entity/chest/normal.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/normal_left.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/normal_right.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/trapped.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/trapped_left.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/chest/trapped_right.png,painted,fitted wood or copper case and moving metal latch
+assets/minecraft/textures/entity/conduit/base.png,retained,"registered animated eye, cage and nautilus shell"
+assets/minecraft/textures/entity/conduit/break_particle.png,retained,"registered animated eye, cage and nautilus shell"
+assets/minecraft/textures/entity/conduit/cage.png,retained,"registered animated eye, cage and nautilus shell"
+assets/minecraft/textures/entity/conduit/closed_eye.png,retained,"registered animated eye, cage and nautilus shell"
+assets/minecraft/textures/entity/conduit/open_eye.png,retained,"registered animated eye, cage and nautilus shell"
+assets/minecraft/textures/entity/conduit/wind.png,retained,"registered animated eye, cage and nautilus shell"
+assets/minecraft/textures/entity/conduit/wind_vertical.png,retained,"registered animated eye, cage and nautilus shell"
+assets/minecraft/textures/entity/copper_golem/copper_golem.png,painted,hand-worked casting on original sculpted UVs
+assets/minecraft/textures/entity/copper_golem/exposed_copper_golem.png,painted,hand-worked casting on original sculpted UVs
+assets/minecraft/textures/entity/copper_golem/oxidized_copper_golem.png,painted,hand-worked casting on original sculpted UVs
+assets/minecraft/textures/entity/copper_golem/weathered_copper_golem.png,painted,hand-worked casting on original sculpted UVs
+assets/minecraft/textures/entity/decorated_pot/angler_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/archer_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/arms_up_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/blade_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/brewer_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/burn_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/danger_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/decorated_pot_base.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/decorated_pot_side.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/explorer_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/flow_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/friend_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/guster_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/heart_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/heartbreak_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/howl_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/miner_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/mourner_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/plenty_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/prize_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/scrape_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/sheaf_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/shelter_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/skull_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/decorated_pot/snort_pottery_pattern.png,painted,wheel-thrown clay and registered slip motif
+assets/minecraft/textures/entity/enchanting_table_book.png,painted,tooled leather cover and inked leaves
+assets/minecraft/textures/entity/end_crystal/end_crystal.png,retained,translucent crystals and animated beam
+assets/minecraft/textures/entity/end_crystal/end_crystal_beam.png,retained,translucent crystals and animated beam
+assets/minecraft/textures/entity/shield/base.png,retained,dye mask
+assets/minecraft/textures/entity/shield/border.png,retained,dye mask
+assets/minecraft/textures/entity/shield/bricks.png,retained,dye mask
+assets/minecraft/textures/entity/shield/circle.png,retained,dye mask
+assets/minecraft/textures/entity/shield/creeper.png,retained,dye mask
+assets/minecraft/textures/entity/shield/cross.png,retained,dye mask
+assets/minecraft/textures/entity/shield/curly_border.png,retained,dye mask
+assets/minecraft/textures/entity/shield/diagonal_left.png,retained,dye mask
+assets/minecraft/textures/entity/shield/diagonal_right.png,retained,dye mask
+assets/minecraft/textures/entity/shield/diagonal_up_left.png,retained,dye mask
+assets/minecraft/textures/entity/shield/diagonal_up_right.png,retained,dye mask
+assets/minecraft/textures/entity/shield/flow.png,retained,dye mask
+assets/minecraft/textures/entity/shield/flower.png,retained,dye mask
+assets/minecraft/textures/entity/shield/globe.png,retained,dye mask
+assets/minecraft/textures/entity/shield/gradient.png,retained,dye mask
+assets/minecraft/textures/entity/shield/gradient_up.png,retained,dye mask
+assets/minecraft/textures/entity/shield/guster.png,retained,dye mask
+assets/minecraft/textures/entity/shield/half_horizontal.png,retained,dye mask
+assets/minecraft/textures/entity/shield/half_horizontal_bottom.png,retained,dye mask
+assets/minecraft/textures/entity/shield/half_vertical.png,retained,dye mask
+assets/minecraft/textures/entity/shield/half_vertical_right.png,retained,dye mask
+assets/minecraft/textures/entity/shield/mojang.png,retained,dye mask
+assets/minecraft/textures/entity/shield/piglin.png,retained,dye mask
+assets/minecraft/textures/entity/shield/rhombus.png,retained,dye mask
+assets/minecraft/textures/entity/shield/skull.png,retained,dye mask
+assets/minecraft/textures/entity/shield/small_stripes.png,retained,dye mask
+assets/minecraft/textures/entity/shield/square_bottom_left.png,retained,dye mask
+assets/minecraft/textures/entity/shield/square_bottom_right.png,retained,dye mask
+assets/minecraft/textures/entity/shield/square_top_left.png,retained,dye mask
+assets/minecraft/textures/entity/shield/square_top_right.png,retained,dye mask
+assets/minecraft/textures/entity/shield/straight_cross.png,retained,dye mask
+assets/minecraft/textures/entity/shield/stripe_bottom.png,retained,dye mask
+assets/minecraft/textures/entity/shield/stripe_center.png,retained,dye mask
+assets/minecraft/textures/entity/shield/stripe_downleft.png,retained,dye mask
+assets/minecraft/textures/entity/shield/stripe_downright.png,retained,dye mask
+assets/minecraft/textures/entity/shield/stripe_left.png,retained,dye mask
+assets/minecraft/textures/entity/shield/stripe_middle.png,retained,dye mask
+assets/minecraft/textures/entity/shield/stripe_right.png,retained,dye mask
+assets/minecraft/textures/entity/shield/stripe_top.png,retained,dye mask
+assets/minecraft/textures/entity/shield/triangle_bottom.png,retained,dye mask
+assets/minecraft/textures/entity/shield/triangle_top.png,retained,dye mask
+assets/minecraft/textures/entity/shield/triangles_bottom.png,retained,dye mask
+assets/minecraft/textures/entity/shield/triangles_top.png,retained,dye mask
+assets/minecraft/textures/entity/shield_base.png,painted,material surface on native held or patterned geometry
+assets/minecraft/textures/entity/shield_base_nopattern.png,painted,material surface on native held or patterned geometry
+assets/minecraft/textures/entity/shulker/shulker.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_black.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_blue.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_brown.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_cyan.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_gray.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_green.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_light_blue.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_light_gray.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_lime.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_magenta.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_orange.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_pink.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_purple.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_red.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_white.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/shulker_yellow.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/shulker/spark.png,retained,separately painted shell and head
+assets/minecraft/textures/entity/signs/acacia.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/bamboo.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/birch.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/cherry.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/crimson.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/dark_oak.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/acacia.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/bamboo.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/birch.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/cherry.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/crimson.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/dark_oak.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/jungle.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/mangrove.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/oak.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/pale_oak.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/spruce.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/hanging/warped.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/jungle.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/mangrove.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/oak.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/pale_oak.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/spruce.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/signs/warped.png,painted,quiet writing field and separate attachment hardware
+assets/minecraft/textures/entity/trident.png,painted,material surface on native held or patterned geometry

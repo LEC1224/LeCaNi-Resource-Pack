@@ -18,6 +18,7 @@ from masonry import MASONRY, dressed
 from held_tools import write_tools
 from panes import write_panes
 from timber import write_timber
+from r3_special import build_special
 from joinery import joinery_asset
 from workshop_surfaces import workshop_surface
 from block_paint import paint_block
@@ -209,6 +210,8 @@ def build(args):
     write_timber(out,van,mat,write_json,save)
     write_tools(out,van,write_json)
     ctm=write_ctm(source,out);write_panes(out,van,source,write_json,save);write_languages(out)
+    refinements=build_special(out,van)
+    coverage=[(path,before,after,refinements.get(path,method)) for path,before,after,method in coverage]
     rows=audit(source,van,out,ctm)
     layered_sources(source,van,out)
     with (HERE/"vanilla-coverage.csv").open("w",encoding="utf-8",newline="") as f:
