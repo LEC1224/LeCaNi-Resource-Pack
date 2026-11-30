@@ -1,0 +1,113 @@
+{
+  "parent": "minecraft:item/lecani_relief/geometry/goat_horn",
+  "textures": {
+    "particle": "minecraft:item/goat_horn",
+    "layer0": "minecraft:item/goat_horn"
+  },
+  "display": {
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        13,
+        7
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -125,
+        0
+      ],
+      "translation": [
+        -1,
+        2,
+        2
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -55,
+        -5
+      ],
+      "translation": [
+        -1,
+        -2.5,
+        -7.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        55,
+        0
+      ],
+      "translation": [
+        -1,
+        2,
+        2
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        115,
+        5
+      ],
+      "translation": [
+        0,
+        -2.5,
+        -7.5
+      ]
+    }
+  }
+}
