@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/resin_bricks",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/resin_bricks_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/resin_bricks_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/resin_bricks_3",
+        "weight": 1
+      }
+    ]
+  }
+}

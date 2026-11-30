@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wheat_stage6",
+  "textures": {
+    "crop": "minecraft:block/lecani_r3/wheat_stage6_1"
+  }
+}

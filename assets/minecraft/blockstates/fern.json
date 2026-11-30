@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/fern",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/fern_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/fern_2",
+        "weight": 2
+      }
+    ]
+  }
+}

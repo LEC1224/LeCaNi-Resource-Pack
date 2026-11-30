@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/polished_blackstone_bricks",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/polished_blackstone_bricks_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/polished_blackstone_bricks_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/polished_blackstone_bricks_3",
+        "weight": 1
+      }
+    ]
+  }
+}

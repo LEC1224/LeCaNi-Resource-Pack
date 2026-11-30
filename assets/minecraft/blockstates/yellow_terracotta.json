@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/yellow_terracotta",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/yellow_terracotta_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/yellow_terracotta_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/yellow_terracotta_3",
+        "weight": 1
+      }
+    ]
+  }
+}

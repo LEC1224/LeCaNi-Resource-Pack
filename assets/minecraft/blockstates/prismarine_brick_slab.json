@@ -1,0 +1,58 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "minecraft:block/prismarine_brick_slab",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/prismarine_brick_slab_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/prismarine_brick_slab_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/prismarine_brick_slab_3",
+        "weight": 1
+      }
+    ],
+    "type=double": [
+      {
+        "model": "minecraft:block/prismarine_bricks",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/prismarine_bricks_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/prismarine_bricks_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/prismarine_bricks_3",
+        "weight": 1
+      }
+    ],
+    "type=top": [
+      {
+        "model": "minecraft:block/prismarine_brick_slab_top",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/prismarine_brick_slab_top_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/prismarine_brick_slab_top_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/prismarine_brick_slab_top_3",
+        "weight": 1
+      }
+    ]
+  }
+}

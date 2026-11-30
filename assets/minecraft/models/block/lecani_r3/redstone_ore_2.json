@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/redstone_ore",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/redstone_ore_2"
+  }
+}

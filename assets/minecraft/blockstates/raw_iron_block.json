@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/raw_iron_block",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/raw_iron_block_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/raw_iron_block_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/raw_iron_block_3",
+        "weight": 1
+      }
+    ]
+  }
+}

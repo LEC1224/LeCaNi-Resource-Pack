@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fern",
+  "textures": {
+    "cross": "minecraft:block/lecani_r3/fern_1"
+  }
+}

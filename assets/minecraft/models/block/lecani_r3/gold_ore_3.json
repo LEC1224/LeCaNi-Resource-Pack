@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/gold_ore",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/gold_ore_3"
+  }
+}

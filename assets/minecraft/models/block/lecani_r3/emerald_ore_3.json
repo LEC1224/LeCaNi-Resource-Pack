@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/emerald_ore",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/emerald_ore_3"
+  }
+}

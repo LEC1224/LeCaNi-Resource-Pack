@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/horn_coral_block",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/horn_coral_block_3"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/resin_bricks",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/resin_bricks_3"
+  }
+}

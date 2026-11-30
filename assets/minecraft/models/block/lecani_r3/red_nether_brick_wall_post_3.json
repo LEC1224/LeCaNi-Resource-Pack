@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/red_nether_brick_wall_post",
+  "textures": {
+    "wall": "minecraft:block/lecani_r3/red_nether_bricks_3"
+  }
+}

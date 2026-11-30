@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/nether_brick_fence_post",
+  "textures": {
+    "texture": "minecraft:block/lecani_r3/nether_bricks_3"
+  }
+}

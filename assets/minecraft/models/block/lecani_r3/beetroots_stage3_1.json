@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/beetroots_stage3",
+  "textures": {
+    "crop": "minecraft:block/lecani_r3/beetroots_stage3_1"
+  }
+}

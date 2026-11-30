@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/red_carpet",
+  "textures": {
+    "wool": "minecraft:block/lecani_r3/red_wool_1"
+  }
+}

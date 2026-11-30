@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/nether_brick_stairs",
+  "textures": {
+    "bottom": "minecraft:block/lecani_r3/nether_bricks_2",
+    "side": "minecraft:block/lecani_r3/nether_bricks_2",
+    "top": "minecraft:block/lecani_r3/nether_bricks_2"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/diamond_ore",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/diamond_ore_3"
+  }
+}

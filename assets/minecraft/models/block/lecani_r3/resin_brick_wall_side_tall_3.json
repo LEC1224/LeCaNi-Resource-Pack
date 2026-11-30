@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/resin_brick_wall_side_tall",
+  "textures": {
+    "wall": "minecraft:block/lecani_r3/resin_bricks_3"
+  }
+}

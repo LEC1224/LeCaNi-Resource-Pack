@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/deepslate_lapis_ore",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/deepslate_lapis_ore_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/deepslate_lapis_ore_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/deepslate_lapis_ore_3",
+        "weight": 1
+      }
+    ]
+  }
+}

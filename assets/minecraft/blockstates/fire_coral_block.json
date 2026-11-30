@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/fire_coral_block",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/fire_coral_block_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/fire_coral_block_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/fire_coral_block_3",
+        "weight": 1
+      }
+    ]
+  }
+}

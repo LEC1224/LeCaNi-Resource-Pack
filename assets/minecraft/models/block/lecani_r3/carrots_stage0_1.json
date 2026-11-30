@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carrots_stage0",
+  "textures": {
+    "crop": "minecraft:block/lecani_r3/carrots_stage0_1"
+  }
+}

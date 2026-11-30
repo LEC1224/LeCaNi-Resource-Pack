@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/iron_ore",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/iron_ore_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/iron_ore_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/iron_ore_3",
+        "weight": 1
+      }
+    ]
+  }
+}

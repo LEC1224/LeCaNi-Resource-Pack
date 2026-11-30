@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/black_carpet",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/black_carpet_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/black_carpet_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/black_carpet_3",
+        "weight": 1
+      }
+    ]
+  }
+}

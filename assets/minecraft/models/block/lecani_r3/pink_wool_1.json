@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/pink_wool",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/pink_wool_1"
+  }
+}

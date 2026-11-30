@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/polished_blackstone_bricks",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/polished_blackstone_bricks_1"
+  }
+}

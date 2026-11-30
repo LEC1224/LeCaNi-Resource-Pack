@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/lapis_ore",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/lapis_ore_2"
+  }
+}

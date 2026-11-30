@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/prismarine_bricks",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/prismarine_bricks_1"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "variants": {
+    "age=0": [
+      {
+        "model": "minecraft:block/beetroots_stage0",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/beetroots_stage0_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/beetroots_stage0_2",
+        "weight": 2
+      }
+    ],
+    "age=1": [
+      {
+        "model": "minecraft:block/beetroots_stage1",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/beetroots_stage1_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/beetroots_stage1_2",
+        "weight": 2
+      }
+    ],
+    "age=2": [
+      {
+        "model": "minecraft:block/beetroots_stage2",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/beetroots_stage2_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/beetroots_stage2_2",
+        "weight": 2
+      }
+    ],
+    "age=3": [
+      {
+        "model": "minecraft:block/beetroots_stage3",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/beetroots_stage3_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/beetroots_stage3_2",
+        "weight": 2
+      }
+    ]
+  }
+}

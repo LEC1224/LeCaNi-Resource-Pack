@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/mud_bricks_north_west_mirrored",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/mud_bricks_north_west_mirrored_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/mud_bricks_north_west_mirrored_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/mud_bricks_north_west_mirrored_3",
+        "weight": 1
+      }
+    ]
+  }
+}

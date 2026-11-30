@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/potted_fern",
+  "textures": {
+    "plant": "minecraft:block/lecani_r3/fern_2"
+  }
+}

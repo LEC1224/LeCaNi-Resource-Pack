@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/brown_wool",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/brown_wool_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/brown_wool_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/brown_wool_3",
+        "weight": 1
+      }
+    ]
+  }
+}

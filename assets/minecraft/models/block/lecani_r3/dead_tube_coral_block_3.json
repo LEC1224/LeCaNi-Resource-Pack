@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/dead_tube_coral_block",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/dead_tube_coral_block_3"
+  }
+}

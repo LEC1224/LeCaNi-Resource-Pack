@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/magenta_concrete_powder",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/magenta_concrete_powder_2"
+  }
+}

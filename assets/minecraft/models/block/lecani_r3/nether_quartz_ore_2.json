@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/nether_quartz_ore",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/nether_quartz_ore_2"
+  }
+}

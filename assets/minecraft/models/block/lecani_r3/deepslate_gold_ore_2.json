@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "minecraft:block/lecani_r3/deepslate_gold_ore_cap_2",
+    "bottom": "minecraft:block/lecani_r3/deepslate_gold_ore_cap_2",
+    "side": "minecraft:block/lecani_r3/deepslate_gold_ore_2"
+  }
+}

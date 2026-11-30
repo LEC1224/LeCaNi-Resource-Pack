@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fire_coral_block",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/fire_coral_block_3"
+  }
+}

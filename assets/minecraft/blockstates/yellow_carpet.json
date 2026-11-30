@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/yellow_carpet",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/lecani_r3/yellow_carpet_1",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/lecani_r3/yellow_carpet_2",
+        "weight": 2
+      },
+      {
+        "model": "minecraft:block/lecani_r3/yellow_carpet_3",
+        "weight": 1
+      }
+    ]
+  }
+}

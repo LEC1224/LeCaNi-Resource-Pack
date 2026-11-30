@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/iron_ore",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/iron_ore_2"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/tall_dry_grass",
+  "textures": {
+    "cross": "minecraft:block/lecani_r3/tall_dry_grass_2"
+  }
+}

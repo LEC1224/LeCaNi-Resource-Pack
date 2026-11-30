@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/raw_copper_block",
+  "textures": {
+    "all": "minecraft:block/lecani_r3/raw_copper_block_3"
+  }
+}
