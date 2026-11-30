@@ -1,4 +1,49 @@
 {
+  "oak_pin_knot_probability": "1/32",
+  "oak_pin_knot_footprint": [
+    3,
+    3
+  ],
+  "registry": {
+    "blockstates": 1168,
+    "items": 1505,
+    "items_using_special_renderers": 79,
+    "geometry_models": 6377,
+    "atlas_sprites": 2609
+  },
+  "blocks": {
+    "distinct_variant_faces": 436,
+    "exact_join_checks": 9844,
+    "host_registered_ore_faces": 72,
+    "verified_placement_choices": 2575,
+    "audited_textures": 1111,
+    "audited_blockstates": 1168
+  },
+  "items": {
+    "item_texture_count": 792,
+    "item_registry_count": 1505,
+    "new_variable_depth_items": 312,
+    "new_held_states": 484,
+    "distinct_new_geometry": 328,
+    "largest_mesh_cuboids": 476
+  },
+  "interface": {
+    "included": 590,
+    "exact alpha layouts": 231,
+    "placed pockets": 1085,
+    "compositor and identity resources": 35,
+    "metadata contracts": 42,
+    "distinct control and blink states": 100,
+    "keyed workstation indicators": 15,
+    "half-heart overlays": 21,
+    "animation frame rectangles": 20,
+    "inherited": 10
+  },
+  "special_renderers": {
+    "reviewed_uv_sheets": 210,
+    "painted_uv_sheets": 97,
+    "double_chest_join_checks": 30
+  },
   "source_pngs": 1030,
   "layered_sources": 9,
   "vanilla_textures": 3517,
@@ -8,9 +53,9 @@
   "connected_pane_colors": 17,
   "door_and_trapdoor_sets": 17,
   "plank_variants_per_species": 8,
-  "secondary_block_faces_repainted": 694,
+  "secondary_block_faces_repainted": 592,
   "palette_templates": 40,
-  "custom_blockstates": 200,
+  "custom_blockstates": 343,
   "ordered_natural_edge_pairs": 1216,
   "max_edge_channel_delta": 0,
   "full_stone_brick_texels": [
@@ -26,6 +71,6 @@
     16,
     8
   ],
-  "zip_bytes": 46913135,
-  "sha1": "393db75730e2ee8aeace05bbda92272b23b6dfc9"
+  "zip_bytes": 55446798,
+  "sha1": "e6121925773d8bfc00a0f01ec557540f35aaca7d"
 }

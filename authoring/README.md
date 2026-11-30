@@ -18,3 +18,5 @@ The resource pack format is 75.0. The verifier opens the installable ZIP, checks
 The terrain and inventory studies were made with the built-in image generator. The [initial directions](art-direction.md), [finishing studies](finishing-studies.md) and [revision art prompts](revision-studies.md) document the artwork. The native swatches, including the first draft’s approved oak, are in the master library.
 
 Revision checks also cover hand-only item-model routing, 64px tool silhouettes and depth bands, weighted plank choices, window and trapdoor geometry, glass sprite bindings, and residual four-texel grid lines on common construction blocks.
+
+The revision 3 build also traces the effective block and item registries and writes per-resource audits for blocks, item definitions, interface sprites and special-renderer UVs. The verifier checks the package against the loose files, all new weighted choices and hand model states, paired chest edges, pottery motifs, bedding dyes, screen layouts and HUD animation frames.
