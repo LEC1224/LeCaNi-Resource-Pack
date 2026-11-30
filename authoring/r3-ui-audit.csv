@@ -1,0 +1,601 @@
+resource,art_treatment,resolution_policy,logical_size,native_size,uv_contract
+assets/minecraft/textures/gui/advancements/backgrounds/adventure.png,Advancement backdrop,included,16x16,64x64,single
+assets/minecraft/textures/gui/advancements/backgrounds/end.png,Advancement backdrop,included,16x16,64x64,single
+assets/minecraft/textures/gui/advancements/backgrounds/husbandry.png,Advancement backdrop,included,16x16,64x64,single
+assets/minecraft/textures/gui/advancements/backgrounds/nether.png,Advancement backdrop,included,16x16,64x64,single
+assets/minecraft/textures/gui/advancements/backgrounds/stone.png,Advancement backdrop,included,16x16,64x64,single
+assets/minecraft/textures/gui/advancements/window.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/book.png,Parchment,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/anvil.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/beacon.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/blast_furnace.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/brewing_stand.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/cartography_table.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/crafter.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/crafting_table.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/creative_inventory/tab_inventory.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/creative_inventory/tab_item_search.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/creative_inventory/tab_items.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/dispenser.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/enchanting_table.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/furnace.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/gamemode_switcher.png,Inventory layout,included,128x128,512x512,single
+assets/minecraft/textures/gui/container/generic_54.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/grindstone.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/hopper.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/horse.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/inventory.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/loom.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/nautilus.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/shulker_box.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/smithing.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/smoker.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/stonecutter.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/container/villager.png,Inventory layout,included,512x256,2048x1024,single
+assets/minecraft/textures/gui/demo_background.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/footer_separator.png,Menu surface,included,32x2,128x8,single
+assets/minecraft/textures/gui/hanging_signs/acacia.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/bamboo.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/birch.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/cherry.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/crimson.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/dark_oak.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/jungle.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/mangrove.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/oak.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/pale_oak.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/spruce.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/hanging_signs/warped.png,Species sign,included,16x16,64x64,single
+assets/minecraft/textures/gui/header_separator.png,Menu surface,included,32x2,128x8,single
+assets/minecraft/textures/gui/inworld_footer_separator.png,Menu surface,included,32x2,128x8,single
+assets/minecraft/textures/gui/inworld_header_separator.png,Menu surface,included,32x2,128x8,single
+assets/minecraft/textures/gui/inworld_menu_background.png,Menu surface,included,16x16,64x64,single
+assets/minecraft/textures/gui/inworld_menu_list_background.png,Menu surface,included,16x16,64x64,single
+assets/minecraft/textures/gui/menu_background.png,Menu surface,included,16x16,64x64,single
+assets/minecraft/textures/gui/menu_list_background.png,Menu surface,included,16x16,64x64,single
+assets/minecraft/textures/gui/presets/isles.png,Original world preview,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/realms/adventure.png,Original world preview,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/realms/empty_frame.png,Inlaid control,included,16x16,64x64,single
+assets/minecraft/textures/gui/realms/experience.png,Original world preview,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/realms/inspiration.png,Original world preview,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/realms/new_world.png,Original world preview,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/realms/no_realms.png,Original world preview,included,130x64,520x256,single
+assets/minecraft/textures/gui/realms/snapshot_realms.png,Original world preview,included,130x64,520x256,single
+assets/minecraft/textures/gui/realms/survival_spawn.png,Original world preview,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/realms/upload.png,Original world preview,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/recipe_book.png,Inventory layout,included,256x256,1024x1024,single
+assets/minecraft/textures/gui/sprites/advancements/box_obtained.png,Inlaid control,included,200x26,800x104,"nine_slice {""border"":10,""height"":26,""type"":""nine_slice"",""width"":200}"
+assets/minecraft/textures/gui/sprites/advancements/box_unobtained.png,Inlaid control,included,200x26,800x104,"nine_slice {""border"":10,""height"":26,""type"":""nine_slice"",""width"":200}"
+assets/minecraft/textures/gui/sprites/advancements/challenge_frame_obtained.png,Inlaid control,included,26x26,104x104,single
+assets/minecraft/textures/gui/sprites/advancements/challenge_frame_unobtained.png,Inlaid control,included,26x26,104x104,single
+assets/minecraft/textures/gui/sprites/advancements/goal_frame_obtained.png,Inlaid control,included,26x26,104x104,single
+assets/minecraft/textures/gui/sprites/advancements/goal_frame_unobtained.png,Inlaid control,included,26x26,104x104,single
+assets/minecraft/textures/gui/sprites/advancements/tab_above_left.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_above_left_selected.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_above_middle.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_above_middle_selected.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_above_right.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_above_right_selected.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_below_left.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_below_left_selected.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_below_middle.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_below_middle_selected.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_below_right.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_below_right_selected.png,Inlaid control,included,28x32,112x128,single
+assets/minecraft/textures/gui/sprites/advancements/tab_left_bottom.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_left_bottom_selected.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_left_middle.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_left_middle_selected.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_left_top.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_left_top_selected.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_right_bottom.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_right_bottom_selected.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_right_middle.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_right_middle_selected.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_right_top.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/tab_right_top_selected.png,Inlaid control,included,32x28,128x112,single
+assets/minecraft/textures/gui/sprites/advancements/task_frame_obtained.png,Inlaid control,included,26x26,104x104,single
+assets/minecraft/textures/gui/sprites/advancements/task_frame_unobtained.png,Inlaid control,included,26x26,104x104,single
+assets/minecraft/textures/gui/sprites/advancements/title_box.png,Inlaid control,included,200x26,800x104,"nine_slice {""border"":10,""height"":26,""type"":""nine_slice"",""width"":200}"
+assets/minecraft/textures/gui/sprites/boss_bar/blue_background.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/blue_progress.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/green_background.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/green_progress.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/notched_10_background.png,Game-composited mask,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/notched_10_progress.png,Game-composited mask,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/notched_12_background.png,Game-composited mask,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/notched_12_progress.png,Game-composited mask,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/notched_20_background.png,Game-composited mask,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/notched_20_progress.png,Game-composited mask,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/notched_6_background.png,Game-composited mask,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/notched_6_progress.png,Game-composited mask,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/pink_background.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/pink_progress.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/purple_background.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/purple_progress.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/red_background.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/red_progress.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/white_background.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/white_progress.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/yellow_background.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/boss_bar/yellow_progress.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/container/anvil/error.png,Workstation overlay,included,28x21,112x84,single
+assets/minecraft/textures/gui/sprites/container/anvil/text_field.png,Inlaid control,included,110x16,440x64,single
+assets/minecraft/textures/gui/sprites/container/anvil/text_field_disabled.png,Inlaid control,included,110x16,440x64,single
+assets/minecraft/textures/gui/sprites/container/beacon/button.png,Inlaid control,included,22x22,88x88,single
+assets/minecraft/textures/gui/sprites/container/beacon/button_disabled.png,Inlaid control,included,22x22,88x88,single
+assets/minecraft/textures/gui/sprites/container/beacon/button_highlighted.png,Inlaid control,included,22x22,88x88,single
+assets/minecraft/textures/gui/sprites/container/beacon/button_selected.png,Inlaid control,included,22x22,88x88,single
+assets/minecraft/textures/gui/sprites/container/beacon/cancel.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/container/beacon/confirm.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/container/blast_furnace/burn_progress.png,Workstation overlay,included,24x16,96x64,single
+assets/minecraft/textures/gui/sprites/container/blast_furnace/lit_progress.png,Workstation overlay,included,14x14,56x56,single
+assets/minecraft/textures/gui/sprites/container/brewing_stand/brew_progress.png,Workstation overlay,included,9x28,36x112,single
+assets/minecraft/textures/gui/sprites/container/brewing_stand/bubbles.png,Workstation overlay,included,12x29,48x116,single
+assets/minecraft/textures/gui/sprites/container/brewing_stand/fuel_length.png,Workstation overlay,included,18x4,72x16,single
+assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_border.png,HUD or menu pictogram,included,12x12,48x48,"nine_slice {""border"":2,""height"":12,""type"":""nine_slice"",""width"":12}"
+assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_fill.png,HUD or menu pictogram,included,6x6,24x24,"nine_slice {""border"":2,""height"":6,""type"":""nine_slice"",""width"":6}"
+assets/minecraft/textures/gui/sprites/container/bundle/bundle_progressbar_full.png,HUD or menu pictogram,included,6x6,24x24,"nine_slice {""border"":2,""height"":6,""type"":""nine_slice"",""width"":6}"
+assets/minecraft/textures/gui/sprites/container/bundle/slot_background.png,Inlaid control,included,24x24,96x96,"nine_slice {""border"":4,""height"":24,""type"":""nine_slice"",""width"":24}"
+assets/minecraft/textures/gui/sprites/container/bundle/slot_highlight_back.png,Game-composited mask,included,24x24,96x96,"nine_slice {""border"":4,""height"":24,""type"":""nine_slice"",""width"":24}"
+assets/minecraft/textures/gui/sprites/container/bundle/slot_highlight_front.png,Game-composited mask,included,24x24,96x96,"nine_slice {""border"":4,""height"":24,""type"":""nine_slice"",""width"":24}"
+assets/minecraft/textures/gui/sprites/container/cartography_table/duplicated_map.png,HUD or menu pictogram,included,50x66,200x264,single
+assets/minecraft/textures/gui/sprites/container/cartography_table/error.png,Workstation overlay,included,28x21,112x84,single
+assets/minecraft/textures/gui/sprites/container/cartography_table/locked.png,HUD or menu pictogram,included,10x14,40x56,single
+assets/minecraft/textures/gui/sprites/container/cartography_table/map.png,HUD or menu pictogram,included,66x66,264x264,single
+assets/minecraft/textures/gui/sprites/container/cartography_table/scaled_map.png,HUD or menu pictogram,included,66x66,264x264,single
+assets/minecraft/textures/gui/sprites/container/crafter/disabled_slot.png,Inlaid control,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/container/crafter/powered_redstone.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/crafter/unpowered_redstone.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/scroller.png,Inlaid control,included,12x15,48x60,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/scroller_disabled.png,Inlaid control,included,12x15,48x60,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_1.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_2.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_3.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_4.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_5.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_6.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_selected_7.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_1.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_2.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_3.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_4.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_5.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_6.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_bottom_unselected_7.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_1.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_2.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_3.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_4.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_5.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_6.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_selected_7.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_1.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_2.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_3.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_4.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_5.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_6.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/creative_inventory/tab_top_unselected_7.png,Inlaid control,included,26x32,104x128,single
+assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot.png,Inlaid control,included,108x19,432x76,single
+assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_disabled.png,Inlaid control,included,108x19,432x76,single
+assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_highlighted.png,Game-composited mask,included,108x19,432x76,single
+assets/minecraft/textures/gui/sprites/container/enchanting_table/level_1.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/enchanting_table/level_1_disabled.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/enchanting_table/level_2.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/enchanting_table/level_2_disabled.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/enchanting_table/level_3.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/enchanting_table/level_3_disabled.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/furnace/burn_progress.png,Workstation overlay,included,24x16,96x64,single
+assets/minecraft/textures/gui/sprites/container/furnace/lit_progress.png,Workstation overlay,included,14x14,56x56,single
+assets/minecraft/textures/gui/sprites/container/grindstone/error.png,Workstation overlay,included,28x21,112x84,single
+assets/minecraft/textures/gui/sprites/container/horse/chest_slots.png,Inlaid control,included,90x54,360x216,single
+assets/minecraft/textures/gui/sprites/container/inventory/effect_background.png,Inlaid control,included,32x32,128x128,"nine_slice {""border"":4,""height"":32,""type"":""nine_slice"",""width"":32}"
+assets/minecraft/textures/gui/sprites/container/inventory/effect_background_ambient.png,Inlaid control,included,32x32,128x128,"nine_slice {""border"":4,""height"":32,""type"":""nine_slice"",""width"":32}"
+assets/minecraft/textures/gui/sprites/container/loom/error.png,Workstation overlay,included,26x26,104x104,single
+assets/minecraft/textures/gui/sprites/container/loom/pattern.png,Inlaid control,included,14x14,56x56,single
+assets/minecraft/textures/gui/sprites/container/loom/pattern_highlighted.png,Inlaid control,included,14x14,56x56,single
+assets/minecraft/textures/gui/sprites/container/loom/pattern_selected.png,Inlaid control,included,14x14,56x56,single
+assets/minecraft/textures/gui/sprites/container/loom/scroller.png,Inlaid control,included,12x15,48x60,single
+assets/minecraft/textures/gui/sprites/container/loom/scroller_disabled.png,Inlaid control,included,12x15,48x60,single
+assets/minecraft/textures/gui/sprites/container/slot.png,Item pocket,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/container/slot/amethyst_shard.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/axe.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/banner.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/banner_pattern.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/boots.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/brewing_fuel.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/chestplate.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/diamond.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/dye.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/emerald.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/helmet.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/hoe.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/horse_armor.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/ingot.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/lapis_lazuli.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/leggings.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/llama_armor.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/nautilus_armor.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/nautilus_armor_inventory.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/pickaxe.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/potion.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/quartz.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/redstone_dust.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/saddle.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/shield.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/shovel.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/smithing_template_armor_trim.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/smithing_template_netherite_upgrade.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/spear.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot/sword.png,Equipment stamp,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/container/slot_highlight_back.png,Game-composited mask,included,24x24,96x96,"nine_slice {""border"":4,""height"":24,""type"":""nine_slice"",""width"":24}"
+assets/minecraft/textures/gui/sprites/container/slot_highlight_front.png,Game-composited mask,included,24x24,96x96,"nine_slice {""border"":4,""height"":24,""type"":""nine_slice"",""width"":24}"
+assets/minecraft/textures/gui/sprites/container/smithing/error.png,Workstation overlay,included,28x21,112x84,single
+assets/minecraft/textures/gui/sprites/container/smoker/burn_progress.png,Workstation overlay,included,24x16,96x64,single
+assets/minecraft/textures/gui/sprites/container/smoker/lit_progress.png,Workstation overlay,included,14x14,56x56,single
+assets/minecraft/textures/gui/sprites/container/stonecutter/recipe.png,Inlaid control,included,16x18,64x72,single
+assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_highlighted.png,Inlaid control,included,16x18,64x72,single
+assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_selected.png,Inlaid control,included,16x18,64x72,single
+assets/minecraft/textures/gui/sprites/container/stonecutter/scroller.png,Inlaid control,included,12x15,48x60,single
+assets/minecraft/textures/gui/sprites/container/stonecutter/scroller_disabled.png,Inlaid control,included,12x15,48x60,single
+assets/minecraft/textures/gui/sprites/container/villager/discount_strikethrough.png,HUD or menu pictogram,included,9x2,36x8,single
+assets/minecraft/textures/gui/sprites/container/villager/experience_bar_background.png,Inlaid control,included,102x5,408x20,single
+assets/minecraft/textures/gui/sprites/container/villager/experience_bar_current.png,HUD or menu pictogram,included,102x5,408x20,single
+assets/minecraft/textures/gui/sprites/container/villager/experience_bar_result.png,HUD or menu pictogram,included,102x5,408x20,single
+assets/minecraft/textures/gui/sprites/container/villager/out_of_stock.png,Workstation overlay,included,28x21,112x84,single
+assets/minecraft/textures/gui/sprites/container/villager/scroller.png,Inlaid control,included,6x27,24x108,single
+assets/minecraft/textures/gui/sprites/container/villager/scroller_disabled.png,Inlaid control,included,6x27,24x108,single
+assets/minecraft/textures/gui/sprites/container/villager/trade_arrow.png,Workstation overlay,included,10x9,40x36,single
+assets/minecraft/textures/gui/sprites/container/villager/trade_arrow_out_of_stock.png,Workstation overlay,included,10x9,40x36,single
+assets/minecraft/textures/gui/sprites/dialog/warning_button.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/dialog/warning_button_disabled.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/dialog/warning_button_highlighted.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/gamemode_switcher/selection.png,HUD or menu pictogram,included,26x26,104x104,single
+assets/minecraft/textures/gui/sprites/gamemode_switcher/slot.png,HUD or menu pictogram,included,26x26,104x104,single
+assets/minecraft/textures/gui/sprites/hud/air.png,HUD or menu pictogram,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/air_bursting.png,HUD or menu pictogram,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/air_empty.png,HUD or menu pictogram,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/armor_empty.png,Armor gauge,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/armor_full.png,Armor gauge,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/armor_half.png,Armor gauge,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/crosshair.png,Game-composited mask,included,15x15,60x60,single
+assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_background.png,Game-composited mask,included,16x4,64x16,single
+assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_full.png,Game-composited mask,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_progress.png,Game-composited mask,included,16x4,64x16,single
+assets/minecraft/textures/gui/sprites/hud/effect_background.png,HUD or menu pictogram,included,24x24,96x96,single
+assets/minecraft/textures/gui/sprites/hud/effect_background_ambient.png,HUD or menu pictogram,included,24x24,96x96,single
+assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/hud/experience_bar_progress.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/hud/food_empty.png,Hunger gauge,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/food_empty_hunger.png,Hunger gauge,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/food_full.png,Hunger gauge,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/food_full_hunger.png,Hunger gauge,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/food_half.png,Hunger gauge,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/food_half_hunger.png,Hunger gauge,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_full_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_half_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/container.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/container_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/container_hardcore.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/container_hardcore_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/frozen_full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/frozen_full_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/frozen_half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/frozen_half_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_full_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_half_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/full_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/half_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/hardcore_full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/hardcore_full_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/hardcore_half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/hardcore_half_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/poisoned_full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/poisoned_full_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/poisoned_half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/poisoned_half_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_full_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_half_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/vehicle_container.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/vehicle_full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/vehicle_half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/withered_full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/withered_full_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/withered_half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/withered_half_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_full.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_full_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_half.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_half_blinking.png,Jewel heart,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/hotbar.png,Server widget,included,182x22,728x88,single
+assets/minecraft/textures/gui/sprites/hud/hotbar_attack_indicator_background.png,Meter,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/hud/hotbar_attack_indicator_progress.png,Meter,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png,Meter,included,29x24,116x96,single
+assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_right.png,Meter,included,29x24,116x96,single
+assets/minecraft/textures/gui/sprites/hud/hotbar_selection.png,Server widget,included,24x23,96x92,single
+assets/minecraft/textures/gui/sprites/hud/jump_bar_background.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/hud/jump_bar_cooldown.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/hud/jump_bar_progress.png,Meter,included,182x5,728x20,single
+assets/minecraft/textures/gui/sprites/hud/locator_bar_arrow_down.png,Game-composited mask,included,7x10,28x40,single
+assets/minecraft/textures/gui/sprites/hud/locator_bar_arrow_up.png,Game-composited mask,included,7x10,28x40,single
+assets/minecraft/textures/gui/sprites/hud/locator_bar_background.png,Meter,included,12x5,48x20,"nine_slice {""border"":{""bottom"":1,""left"":5,""right"":5,""top"":1},""height"":5,""type"":""nine_slice"",""width"":12}"
+assets/minecraft/textures/gui/sprites/hud/locator_bar_dot/bowtie.png,Game-composited mask,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/locator_bar_dot/default_0.png,Game-composited mask,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/locator_bar_dot/default_1.png,Game-composited mask,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/locator_bar_dot/default_2.png,Game-composited mask,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/hud/locator_bar_dot/default_3.png,Game-composited mask,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/icon/accessibility.png,HUD or menu pictogram,included,15x15,60x60,single
+assets/minecraft/textures/gui/sprites/icon/chat_modified.png,HUD or menu pictogram,included,9x9,36x36,single
+assets/minecraft/textures/gui/sprites/icon/checkmark.png,HUD or menu pictogram,included,9x8,36x32,single
+assets/minecraft/textures/gui/sprites/icon/draft_report.png,HUD or menu pictogram,included,15x15,60x60,single
+assets/minecraft/textures/gui/sprites/icon/info.png,HUD or menu pictogram,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/icon/invite.png,HUD or menu pictogram,included,14x14,56x56,single
+assets/minecraft/textures/gui/sprites/icon/language.png,HUD or menu pictogram,included,15x15,60x60,single
+assets/minecraft/textures/gui/sprites/icon/link.png,HUD or menu pictogram,included,15x15,60x60,single
+assets/minecraft/textures/gui/sprites/icon/link_highlighted.png,HUD or menu pictogram,included,15x15,60x60,single
+assets/minecraft/textures/gui/sprites/icon/music_notes.png,HUD or menu pictogram,included,16x128,64x512,single
+assets/minecraft/textures/gui/sprites/icon/new_realm.png,HUD or menu pictogram,included,40x20,160x80,single
+assets/minecraft/textures/gui/sprites/icon/news.png,HUD or menu pictogram,included,14x14,56x56,single
+assets/minecraft/textures/gui/sprites/icon/ping_1.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/icon/ping_2.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/icon/ping_3.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/icon/ping_4.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/icon/ping_5.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/icon/ping_unknown.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/icon/search.png,HUD or menu pictogram,included,12x12,48x48,single
+assets/minecraft/textures/gui/sprites/icon/trial_available.png,HUD or menu pictogram,included,8x48,32x192,single
+assets/minecraft/textures/gui/sprites/icon/unseen_notification.png,HUD or menu pictogram,included,10x10,40x40,single
+assets/minecraft/textures/gui/sprites/icon/video_link.png,HUD or menu pictogram,included,15x15,60x60,single
+assets/minecraft/textures/gui/sprites/icon/video_link_highlighted.png,HUD or menu pictogram,included,15x15,60x60,single
+assets/minecraft/textures/gui/sprites/notification/1.png,HUD or menu pictogram,included,8x8,32x32,single
+assets/minecraft/textures/gui/sprites/notification/2.png,HUD or menu pictogram,included,8x8,32x32,single
+assets/minecraft/textures/gui/sprites/notification/3.png,HUD or menu pictogram,included,8x8,32x32,single
+assets/minecraft/textures/gui/sprites/notification/4.png,HUD or menu pictogram,included,8x8,32x32,single
+assets/minecraft/textures/gui/sprites/notification/5.png,HUD or menu pictogram,included,8x8,32x32,single
+assets/minecraft/textures/gui/sprites/notification/more.png,HUD or menu pictogram,included,8x8,32x32,single
+assets/minecraft/textures/gui/sprites/pending_invite/accept.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/pending_invite/accept_highlighted.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/pending_invite/reject.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/pending_invite/reject_highlighted.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/player_list/make_operator.png,HUD or menu pictogram,included,8x7,32x28,single
+assets/minecraft/textures/gui/sprites/player_list/remove_operator.png,HUD or menu pictogram,included,8x7,32x28,single
+assets/minecraft/textures/gui/sprites/player_list/remove_player.png,HUD or menu pictogram,included,8x7,32x28,single
+assets/minecraft/textures/gui/sprites/popup/background.png,Inlaid control,included,236x34,944x136,"nine_slice {""border"":6,""height"":34,""type"":""nine_slice"",""width"":236}"
+assets/minecraft/textures/gui/sprites/realm_status/closed.png,HUD or menu pictogram,included,10x28,40x112,single
+assets/minecraft/textures/gui/sprites/realm_status/expired.png,HUD or menu pictogram,included,10x28,40x112,single
+assets/minecraft/textures/gui/sprites/realm_status/expires_soon.png,HUD or menu pictogram,included,10x56,40x224,single
+assets/minecraft/textures/gui/sprites/realm_status/open.png,HUD or menu pictogram,included,10x28,40x112,single
+assets/minecraft/textures/gui/sprites/recipe_book/button.png,Recipe emblem,included,20x18,80x72,single
+assets/minecraft/textures/gui/sprites/recipe_book/button_highlighted.png,Recipe emblem,included,20x18,80x72,single
+assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay.png,Inlaid control,included,24x24,96x96,single
+assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_disabled.png,Inlaid control,included,24x24,96x96,single
+assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_disabled_highlighted.png,Inlaid control,included,24x24,96x96,single
+assets/minecraft/textures/gui/sprites/recipe_book/crafting_overlay_highlighted.png,Inlaid control,included,24x24,96x96,single
+assets/minecraft/textures/gui/sprites/recipe_book/filter_disabled.png,Recipe emblem,included,26x16,104x64,single
+assets/minecraft/textures/gui/sprites/recipe_book/filter_disabled_highlighted.png,Recipe emblem,included,26x16,104x64,single
+assets/minecraft/textures/gui/sprites/recipe_book/filter_enabled.png,Recipe emblem,included,26x16,104x64,single
+assets/minecraft/textures/gui/sprites/recipe_book/filter_enabled_highlighted.png,Recipe emblem,included,26x16,104x64,single
+assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_disabled.png,Recipe emblem,included,26x16,104x64,single
+assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_disabled_highlighted.png,Recipe emblem,included,26x16,104x64,single
+assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_enabled.png,Recipe emblem,included,26x16,104x64,single
+assets/minecraft/textures/gui/sprites/recipe_book/furnace_filter_enabled_highlighted.png,Recipe emblem,included,26x16,104x64,single
+assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay.png,Inlaid control,included,24x24,96x96,single
+assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_disabled.png,Inlaid control,included,24x24,96x96,single
+assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_disabled_highlighted.png,Inlaid control,included,24x24,96x96,single
+assets/minecraft/textures/gui/sprites/recipe_book/furnace_overlay_highlighted.png,Inlaid control,included,24x24,96x96,single
+assets/minecraft/textures/gui/sprites/recipe_book/overlay_recipe.png,Inlaid control,included,32x32,128x128,"nine_slice {""border"":4,""height"":32,""type"":""nine_slice"",""width"":32}"
+assets/minecraft/textures/gui/sprites/recipe_book/page_backward.png,HUD or menu pictogram,included,12x17,48x68,single
+assets/minecraft/textures/gui/sprites/recipe_book/page_backward_highlighted.png,HUD or menu pictogram,included,12x17,48x68,single
+assets/minecraft/textures/gui/sprites/recipe_book/page_forward.png,HUD or menu pictogram,included,12x17,48x68,single
+assets/minecraft/textures/gui/sprites/recipe_book/page_forward_highlighted.png,HUD or menu pictogram,included,12x17,48x68,single
+assets/minecraft/textures/gui/sprites/recipe_book/slot_craftable.png,Inlaid control,included,25x25,100x100,single
+assets/minecraft/textures/gui/sprites/recipe_book/slot_many_craftable.png,Inlaid control,included,25x25,100x100,single
+assets/minecraft/textures/gui/sprites/recipe_book/slot_many_uncraftable.png,Inlaid control,included,25x25,100x100,single
+assets/minecraft/textures/gui/sprites/recipe_book/slot_uncraftable.png,Inlaid control,included,25x25,100x100,single
+assets/minecraft/textures/gui/sprites/recipe_book/tab.png,Inlaid control,included,35x27,140x108,single
+assets/minecraft/textures/gui/sprites/recipe_book/tab_selected.png,Inlaid control,included,35x27,140x108,single
+assets/minecraft/textures/gui/sprites/server_list/incompatible.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/join.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/server_list/join_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/server_list/move_down.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/server_list/move_down_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/server_list/move_up.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/server_list/move_up_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/server_list/ping_1.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/ping_2.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/ping_3.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/ping_4.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/ping_5.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/pinging_1.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/pinging_2.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/pinging_3.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/pinging_4.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/pinging_5.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/server_list/unreachable.png,HUD or menu pictogram,included,10x8,40x32,single
+assets/minecraft/textures/gui/sprites/social_interactions/background.png,Inlaid control,included,236x34,944x136,"nine_slice {""border"":8,""height"":34,""type"":""nine_slice"",""width"":236}"
+assets/minecraft/textures/gui/sprites/social_interactions/mute_button.png,Inlaid control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/social_interactions/mute_button_highlighted.png,Inlaid control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/social_interactions/report_button.png,Inlaid control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/social_interactions/report_button_disabled.png,Inlaid control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/social_interactions/report_button_highlighted.png,Inlaid control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/social_interactions/unmute_button.png,Inlaid control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/social_interactions/unmute_button_highlighted.png,Inlaid control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/spectator/close.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/spectator/scroll_left.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/spectator/scroll_right.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/spectator/teleport_to_player.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/spectator/teleport_to_team.png,HUD or menu pictogram,included,16x16,64x64,single
+assets/minecraft/textures/gui/sprites/statistics/block_mined.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/statistics/header.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/statistics/item_broken.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/statistics/item_crafted.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/statistics/item_dropped.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/statistics/item_picked_up.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/statistics/item_used.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/statistics/sort_down.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/statistics/sort_up.png,HUD or menu pictogram,included,18x18,72x72,single
+assets/minecraft/textures/gui/sprites/toast/advancement.png,Inlaid control,included,160x32,640x128,single
+assets/minecraft/textures/gui/sprites/toast/mouse.png,HUD or menu pictogram,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/toast/movement_keys.png,HUD or menu pictogram,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/toast/now_playing.png,Inlaid control,included,160x32,640x128,"nine_slice {""border"":4,""height"":32,""type"":""nine_slice"",""width"":160}"
+assets/minecraft/textures/gui/sprites/toast/recipe.png,Inlaid control,included,160x32,640x128,single
+assets/minecraft/textures/gui/sprites/toast/recipe_book.png,Tutorial illustration,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/toast/right_click.png,HUD or menu pictogram,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/toast/social_interactions.png,HUD or menu pictogram,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/toast/system.png,Inlaid control,included,160x64,640x256,"nine_slice {""border"":{""bottom"":4,""left"":17,""right"":4,""top"":30},""height"":64,""type"":""nine_slice"",""width"":160}"
+assets/minecraft/textures/gui/sprites/toast/tree.png,Tutorial illustration,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/toast/tutorial.png,Inlaid control,included,160x32,640x128,"nine_slice {""border"":3,""height"":32,""type"":""nine_slice"",""width"":160}"
+assets/minecraft/textures/gui/sprites/toast/wooden_planks.png,Tutorial illustration,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/tooltip/background.png,Tooltip,included,100x100,400x400,"nine_slice {""border"":9,""height"":100,""type"":""nine_slice"",""width"":100}"
+assets/minecraft/textures/gui/sprites/tooltip/frame.png,Tooltip,included,100x100,400x400,"nine_slice {""border"":10,""height"":100,""stretch_inner"":true,""type"":""nine_slice"",""width"":100}"
+assets/minecraft/textures/gui/sprites/transferable_list/move_down.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/transferable_list/move_down_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/transferable_list/move_up.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/transferable_list/move_up_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/transferable_list/select.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/transferable_list/select_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/transferable_list/unselect.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/transferable_list/unselect_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/widget/button.png,Server widget,included,200x20,800x80,"nine_slice {""border"":3,""height"":20,""type"":""nine_slice"",""width"":200}"
+assets/minecraft/textures/gui/sprites/widget/button_disabled.png,Server widget,included,200x20,800x80,"nine_slice {""border"":1,""height"":20,""type"":""nine_slice"",""width"":200}"
+assets/minecraft/textures/gui/sprites/widget/button_highlighted.png,Server widget,included,200x20,800x80,"nine_slice {""border"":3,""height"":20,""type"":""nine_slice"",""width"":200}"
+assets/minecraft/textures/gui/sprites/widget/checkbox.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/widget/checkbox_highlighted.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/widget/checkbox_selected.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/widget/checkbox_selected_highlighted.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/widget/cross_button.png,Menu control,included,14x14,56x56,single
+assets/minecraft/textures/gui/sprites/widget/cross_button_highlighted.png,Menu control,included,14x14,56x56,single
+assets/minecraft/textures/gui/sprites/widget/locked_button.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/widget/locked_button_disabled.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/widget/locked_button_highlighted.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/widget/page_backward.png,Menu control,included,23x13,92x52,single
+assets/minecraft/textures/gui/sprites/widget/page_backward_highlighted.png,Menu control,included,23x13,92x52,single
+assets/minecraft/textures/gui/sprites/widget/page_forward.png,Menu control,included,23x13,92x52,single
+assets/minecraft/textures/gui/sprites/widget/page_forward_highlighted.png,Menu control,included,23x13,92x52,single
+assets/minecraft/textures/gui/sprites/widget/scroller.png,Menu control,included,6x32,24x128,"nine_slice {""border"":1,""height"":32,""type"":""nine_slice"",""width"":6}"
+assets/minecraft/textures/gui/sprites/widget/scroller_background.png,Menu control,included,6x32,24x128,"nine_slice {""border"":1,""height"":32,""type"":""nine_slice"",""width"":6}"
+assets/minecraft/textures/gui/sprites/widget/slider.png,Menu control,included,200x20,800x80,"nine_slice {""border"":1,""height"":20,""type"":""nine_slice"",""width"":200}"
+assets/minecraft/textures/gui/sprites/widget/slider_handle.png,Menu control,included,8x20,32x80,"nine_slice {""border"":{""bottom"":3,""left"":2,""right"":2,""top"":2},""height"":20,""type"":""nine_slice"",""width"":8}"
+assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png,Menu control,included,8x20,32x80,"nine_slice {""border"":{""bottom"":3,""left"":2,""right"":2,""top"":2},""height"":20,""type"":""nine_slice"",""width"":8}"
+assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png,Menu control,included,200x20,800x80,"nine_slice {""border"":1,""height"":20,""type"":""nine_slice"",""width"":200}"
+assets/minecraft/textures/gui/sprites/widget/slot_frame.png,Menu control,included,80x80,320x320,single
+assets/minecraft/textures/gui/sprites/widget/tab.png,Menu control,included,130x24,520x96,"nine_slice {""border"":{""bottom"":0,""left"":2,""right"":2,""top"":2},""height"":24,""type"":""nine_slice"",""width"":130}"
+assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png,Menu control,included,130x24,520x96,"nine_slice {""border"":{""bottom"":0,""left"":2,""right"":2,""top"":2},""height"":24,""type"":""nine_slice"",""width"":130}"
+assets/minecraft/textures/gui/sprites/widget/tab_selected.png,Menu control,included,130x24,520x96,"nine_slice {""border"":{""bottom"":0,""left"":2,""right"":2,""top"":2},""height"":24,""type"":""nine_slice"",""width"":130}"
+assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png,Menu control,included,130x24,520x96,"nine_slice {""border"":{""bottom"":0,""left"":2,""right"":2,""top"":2},""height"":24,""type"":""nine_slice"",""width"":130}"
+assets/minecraft/textures/gui/sprites/widget/text_field.png,Menu control,included,200x20,800x80,"nine_slice {""border"":1,""height"":20,""type"":""nine_slice"",""width"":200}"
+assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png,Menu control,included,200x20,800x80,"nine_slice {""border"":1,""height"":20,""type"":""nine_slice"",""width"":200}"
+assets/minecraft/textures/gui/sprites/widget/unlocked_button.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/widget/unlocked_button_disabled.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/widget/unlocked_button_highlighted.png,Menu control,included,20x20,80x80,single
+assets/minecraft/textures/gui/sprites/world_list/error.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/world_list/error_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/world_list/join.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/world_list/join_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/world_list/marked_join.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/world_list/marked_join_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/world_list/warning.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/sprites/world_list/warning_highlighted.png,HUD or menu pictogram,included,32x32,128x128,single
+assets/minecraft/textures/gui/tab_header_background.png,Menu surface,included,16x16,64x64,single
+assets/minecraft/textures/gui/title/background/panorama_0.png,Inherited title or panorama,inherited,1024x1024,,single
+assets/minecraft/textures/gui/title/background/panorama_1.png,Inherited title or panorama,inherited,1024x1024,,single
+assets/minecraft/textures/gui/title/background/panorama_2.png,Inherited title or panorama,inherited,1024x1024,,single
+assets/minecraft/textures/gui/title/background/panorama_3.png,Inherited title or panorama,inherited,1024x1024,,single
+assets/minecraft/textures/gui/title/background/panorama_4.png,Inherited title or panorama,inherited,1024x1024,,single
+assets/minecraft/textures/gui/title/background/panorama_5.png,Inherited title or panorama,inherited,1024x1024,,single
+assets/minecraft/textures/gui/title/background/panorama_overlay.png,Inherited title or panorama,inherited,1x1,,single
+assets/minecraft/textures/gui/title/edition.png,Inherited title or panorama,inherited,512x64,,single
+assets/minecraft/textures/gui/title/minceraft.png,Wordmark,included,1024x256,4096x1024,single
+assets/minecraft/textures/gui/title/minecraft.png,Inherited title or panorama,inherited,1024x256,,single
+assets/minecraft/textures/gui/title/mojangstudios.png,Inherited title or panorama,inherited,512x512,,single
+assets/minecraft/textures/gui/title/realms.png,Wordmark,included,512x256,2048x1024,single
+assets/minecraft/textures/map/decorations/black_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/blue_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/blue_marker.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/brown_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/cyan_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/desert_village.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/frame.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/gray_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/green_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/jungle_temple.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/light_blue_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/light_gray_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/lime_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/magenta_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/ocean_monument.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/orange_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/pink_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/plains_village.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/player.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/player_off_limits.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/player_off_map.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/purple_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/red_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/red_marker.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/red_x.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/savanna_village.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/snowy_village.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/swamp_hut.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/taiga_village.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/target_point.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/target_x.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/trial_chambers.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/white_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/woodland_mansion.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/decorations/yellow_banner.png,Map symbol,included,8x8,32x32,single
+assets/minecraft/textures/map/map_background.png,Parchment,included,64x64,256x256,single
+assets/minecraft/textures/map/map_background_checkerboard.png,Parchment,included,128x128,512x512,single
+assets/minecraft/textures/mob_effect/absorption.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/bad_omen.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/blindness.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/breath_of_the_nautilus.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/conduit_power.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/darkness.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/dolphins_grace.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/fire_resistance.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/glowing.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/haste.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/health_boost.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/hero_of_the_village.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/hunger.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/infested.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/instant_damage.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/instant_health.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/invisibility.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/jump_boost.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/levitation.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/luck.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/mining_fatigue.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/nausea.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/night_vision.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/oozing.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/poison.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/raid_omen.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/regeneration.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/resistance.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/saturation.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/slow_falling.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/slowness.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/speed.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/strength.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/trial_omen.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/unluck.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/water_breathing.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/weakness.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/weaving.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/wind_charged.png,Effect icon,included,18x18,72x72,single
+assets/minecraft/textures/mob_effect/wither.png,Effect icon,included,18x18,72x72,single
