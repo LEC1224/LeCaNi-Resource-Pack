@@ -19,6 +19,10 @@ from held_tools import write_tools
 from panes import write_panes
 from timber import write_timber
 from r3_special import build_special
+from r3_blocks import build_blocks
+from r3_items import build_items
+from r3_registry import verify_registry
+from r3_ui import write_ui
 from joinery import joinery_asset
 from workshop_surfaces import workshop_surface
 from block_paint import paint_block
@@ -189,7 +193,7 @@ def variation_models(van,out,mat):
 
 def build(args):
     source=args.server.resolve();out=OUTPUT;van=Vanilla(args.jar,args.assets);mat=Materials(van,source)
-    write_json(out/"pack.mcmeta",{"pack":{"description":{"text":TITLE+"\nHearthland & Honey Limestone · 64× · r2 · Java 1.21.11"},"min_format":[75,0],"max_format":[75,0]}})
+    write_json(out/"pack.mcmeta",{"pack":{"description":{"text":TITLE+"\nHearthland & Honey Limestone · 64× · r3 · Java 1.21.11"},"min_format":[75,0],"max_format":[75,0]}})
     shutil.copyfile(source/"pack.png",out/"pack.png")
     coverage=[];groups=Counter()
     for path in sorted(k for k in van.names if k.startswith(TEX) and k.endswith(".png")):
@@ -211,12 +215,25 @@ def build(args):
     write_tools(out,van,write_json)
     ctm=write_ctm(source,out);write_panes(out,van,source,write_json,save);write_languages(out)
     refinements=build_special(out,van)
-    coverage=[(path,before,after,refinements.get(path,method)) for path,before,after,method in coverage]
     rows=audit(source,van,out,ctm)
     layered_sources(source,van,out)
     with (HERE/"vanilla-coverage.csv").open("w",encoding="utf-8",newline="") as f:
         w=csv.writer(f);w.writerow(["resource","vanilla_size","draft_size","method"]);w.writerows(coverage)
-    print(json.dumps({"server_pngs":len(rows),"vanilla_pngs":len(coverage),"rendered":dict(groups),"additional_terrain_faces":count,"weighted_blocks":len(models),"ctm_tiles":len(ctm)},indent=2),flush=True)
+    blocks=build_blocks(out,van,source)
+    items=build_items(out,van,source)
+    refinements.update(write_ui(out,van,source))
+    with (HERE/"r3-block-audit.csv").open(encoding="utf8") as f:
+        for row in csv.DictReader(f):
+            if row["kind"]=="texture":
+                refinements[TEX+"block/"+row["resource"]+".png"]=row["treatment"]
+    with (HERE/"r3-item-audit.csv").open(encoding="utf8") as f:
+        refinements.update({row["resource"]:row["treatment"] for row in csv.DictReader(f) if row["kind"]=="texture"})
+    with (HERE/"vanilla-coverage.csv").open("w",encoding="utf8",newline="") as f:
+        writer=csv.writer(f)
+        writer.writerow(["resource","vanilla_size","draft_size","method"])
+        writer.writerows((path,before,after,refinements.get(path,method)) for path,before,after,method in coverage)
+    registry=verify_registry(out,van,write=True)
+    print(json.dumps({"server_pngs":len(rows),"vanilla_pngs":len(coverage),"rendered":dict(groups),"additional_terrain_faces":count,"weighted_blocks":len(models),"ctm_tiles":len(ctm),"blocks":blocks,"items":items,"registry":registry},indent=2),flush=True)
 
 if __name__=="__main__":
     a=argparse.ArgumentParser();a.add_argument("--server",required=True,type=Path);a.add_argument("--jar",required=True,type=Path);a.add_argument("--assets",required=True,type=Path);build(a.parse_args())

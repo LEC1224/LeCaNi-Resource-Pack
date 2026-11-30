@@ -19,6 +19,10 @@ from panes import PANES
 from materials import WOODS
 from timber import OAK_WEIGHTS, WEIGHTS, hearthland_oak
 from r3_special import verify_special
+from r3_blocks import verify_blocks
+from r3_items import verify_items
+from r3_ui_review import verify_ui
+from r3_registry import verify_registry
 from joinery import SPECIES
 from server import TEX,CTM,PAINTINGS,CTM_NEIGHBORS
 from sprites import animation_grid
@@ -243,7 +247,9 @@ def validate(bundle,source,van):
                 base=before if isinstance(before,dict) else before[0]
                 assert choices[0]["model"]==base["model"]
                 assert all(all(v.get(k)==base.get(k) for k in ("x","y","uvlock")) for v in choices)
-    print(json.dumps(dict(special_renderers=verify_special(root,van),source_pngs=len(audit),layered_sources=len(layers),vanilla_textures=len(cov),ctm_states=checked_ctm,
+    print(json.dumps(dict(oak_pin_knot_probability="1/32",oak_pin_knot_footprint=[3,3],
+        registry=verify_registry(root,van),blocks=verify_blocks(root,van),items=verify_items(root,van),
+        interface=verify_ui(root,van,source),special_renderers=verify_special(root,van),source_pngs=len(audit),layered_sources=len(layers),vanilla_textures=len(cov),ctm_states=checked_ctm,
         animation_sheets=frames,held_tool_models=held,connected_pane_colors=len(PANES),door_and_trapdoor_sets=len(SPECIES),plank_variants_per_species=len(WEIGHTS),secondary_block_faces_repainted=repainted,palette_templates=paletted,custom_blockstates=len(models),ordered_natural_edge_pairs=paircount,max_edge_channel_delta=worst,
         full_stone_brick_texels=[64,32],deepslate_brick_texels=[64,32],cobblestone_courses=3,deepslate_tile_texels=[16,8],zip_bytes=bundle.stat().st_size,sha1=hashlib.sha1(bundle.read_bytes()).hexdigest()),indent=2))
 
