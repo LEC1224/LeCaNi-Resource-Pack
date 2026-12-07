@@ -1,3 +1,7 @@
+2026-12-07
+  Kompatibelt med Minecraft 26.3.
+  Anpassade rustningstexturer fungerar igen.
+
 2025-11-28
   Lagt in connected glass
   Fixade till deepslate

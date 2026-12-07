@@ -1,7 +1,13 @@
 {
     "pack": {
-        "min_format": 69,
-        "max_format": 69,
+        "min_format": [
+            97,
+            1
+        ],
+        "max_format": [
+            104,
+            0
+        ],
         "description": "LeCaNis Resource Pack"
     }
 }
