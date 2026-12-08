@@ -1,13 +1,13 @@
 {
-    "pack": {
-        "min_format": [
-            97,
-            1
-        ],
-        "max_format": [
-            104,
-            0
-        ],
-        "description": "LeCaNis Resource Pack"
-    }
+  "pack": {
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ],
+    "description": "LeCaNi Nostalgia\nClassic LeCaNi textures for Java 26.3"
+  }
 }

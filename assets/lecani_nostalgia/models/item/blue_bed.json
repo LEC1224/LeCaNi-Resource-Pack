@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lecani_nostalgia:item/blue_bed"
+  }
+}
